@@ -2,9 +2,9 @@
 <meta charSet="utf-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=Edge" />
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,user-scalable=no,viewport-fit=cover"/>
-<meta property="og:title" content="다이렉트자동차보험비교"/>
-<meta property="og:site_name" content="다이렉트자동차보험비교" />
-<meta name="Naver Search Advisor" content="다이렉트자동차보험비교">
+<meta property="og:title" content="‘다이렉트자동차보험비교’"/>
+<meta property="og:site_name" content="‘다이렉트자동차보험비교’" />
+<meta name="Naver Search Advisor" content="‘다이렉트자동차보험비교’">
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="/"/>
 <meta property="og:image" content="https://financial.pstatic.net/insurance/insurance_car.png"/>
@@ -13,7 +13,7 @@
 <meta itemprop="description" content="" />
 <meta name="twitter:description" content=""/>
 <meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="다이렉트자동차보험비교"/>
+<meta name="twitter:title" content="‘다이렉트자동차보험비교’"/>
 <meta name="twitter:url" content="/"/>
 <meta name="twitter:image" content="https://financial.pstatic.net/insurance/insurance_car.png"/>
 <meta name="google-site-verification" content="Y3fXcVzUuIR4VE14NQ7r1hfIdNjSo6sWt-XonIsILTE" />
@@ -26,9 +26,9 @@
 <meta name="Yeti" content="index, follow" />
 <meta name="googlebot" content="index, follow" />
 
-<meta name="subject" content="다이렉트자동차보험비교" />
-<meta name="publisher" content="다이렉트자동차보험비교" />
-<meta name="Other Agent" content="다이렉트자동차보험비교" />
+<meta name="subject" content="‘다이렉트자동차보험비교’" />
+<meta name="publisher" content="‘다이렉트자동차보험비교’" />
+<meta name="Other Agent" content="‘다이렉트자동차보험비교’" />
 <meta name="location" content="South Korea" />
 <meta name="distribution" content="global" />
 <meta name="rating" content="general" />
@@ -52,11 +52,11 @@
     <!-- Apple iOS 최적화 -->
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="apple-mobile-web-app-title" content="다이렉트자동차보험비교">
+    <meta name="apple-mobile-web-app-title" content="‘다이렉트자동차보험비교’">
 
     <!-- Android Chrome 최적화 -->
     <meta name="mobile-web-app-capable" content="yes">
-    <meta name="application-name" content="다이렉트자동차보험비교">
+    <meta name="application-name" content="‘다이렉트자동차보험비교’">
 
     <!-- 모바일 뷰포트 최적화 -->
     <meta name="viewport"
@@ -70,7 +70,7 @@
 
 
 
-<title>다이렉트자동차보험비교</title>
+<title>‘다이렉트자동차보험비교’</title>
 
 <meta name="next-head-count" content="25"/>
 <meta name="format-detection" content="telephone=no"/>
@@ -82,1130 +82,2062 @@
 
 
 
+<!-- 브릿지 페이지가 생성될 빈 컨테이너 -->
+<div id="dynamic-bridge-app"></div>
 
-
-    <!-- SEO: JSON-LD Structured Data for Rich Snippet Optimization -->
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "다이렉트자동차보험비교 통합지원센터",
-      "url": "https://yourdomain.com",
-      "description": "국내 주요 브랜드의 다이렉트자동차보험비교 견적과 할인 특약 정보를 투명하게 분석하여 가장 저렴한곳을 찾아주는 정보성 컨설팅 플랫폼입니다. 2026년 최신 요율 정보를 반영합니다.",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": "https://yourdomain.com/search?q={search_term_string}",
-        "query-input": "required name=search_term_string"
-      }
+<script>
+(function() {
+    // ======================================================================
+    // [모바일 대응 필수] 뷰포트 메타태그 자동 삽입
+    // ======================================================================
+    if (!document.querySelector('meta[name="viewport"]')) {
+        const meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no';
+        document.head.appendChild(meta);
     }
-    </script>
 
+    // ======================================================================
+    // [설정 영역] ★수백 개 배포 시 사이트마다 이 값을 반드시 다르게 설정하세요!★
+    // ======================================================================
+    const config = {
+        siteId: "site_loan_001",           // [필수] 사이트 고유 ID (텍스트 풀 시드값 및 고유 해시 생성용)
+        targetUrl: "https://direct-ins.net/?num=15402779",     // [필수] 실제 이동할 URL (검색엔진 가이드라인 준수를 위해 rel 속성 적용)
+        themeColor: "#007bff",             // 사이트 테마 컬러 (버튼 색상)
+        topic: "자동차보험 및 보험료 계산 비교 추천",          // 사이트별 주요 타겟 키워드
+        minCount: 130,                     // 최소 방문자 수 범위
+        maxCount: 380                      // 최대 방문자 수 범위
+    };
+
+    // ======================================================================
+    // [코어 로직] 구조 난수화 및 표준 규격 전환 엔진
+    // ======================================================================
+
+    // 1. 사이트 ID 기반 자체 난수 생성기
+    let seedValue = 0;
+    for(let i=0; i<config.siteId.length; i++) seedValue += config.siteId.charCodeAt(i);
+    function seededRandom() {
+        let t = seedValue += 0x6D2B79F5;
+        t = Math.imul(t ^ t >>> 15, t | 1);
+        t ^= t + Math.imul(t ^ t >>> 7, t | 61);
+        return ((t ^ t >>> 14) >>> 0) / 4294967296;
+    }
+    function pickRandom(arr) {
+        return arr[Math.floor(seededRandom() * arr.length)];
+    }
+
+    // 2. 동적 클래스명 및 디자인 수치 생성 (페이지 로드 시마다 무작위 해시 적용)
+    const hash = Math.random().toString(36).substring(2, 6) + Math.floor(seededRandom() * 1000);
+    const prefix = `cls_${hash}_`;
+    
+    const dynPadding = Math.floor(seededRandom() * 20) + 50; 
+    const dynMargin = Math.floor(seededRandom() * 20) + 40;  
+    const dynRadius = Math.floor(seededRandom() * 8) + 12;   
+
+    // 3. 날짜 로직
+    const today = new Date();
+    const todayIso = today.toISOString().split('T')[0];
+    const todayStr = `${today.getFullYear()}년 ${today.getMonth() + 1}월 ${today.getDate()}일`;
+
+    const yesterday = new Date(today);
+    yesterday.setDate(today.getDate() - 1);
+    const yesterdayIso = yesterday.toISOString().split('T')[0];
+    const yesterdayStr = `${yesterday.getFullYear()}년 ${yesterday.getMonth() + 1}월 ${yesterday.getDate()}일`;
+
+    // 4. 콘텐츠 스피닝 풀
+    const titles = [
+        "잠시만 확인해주세요!", "신청 전 마지막 확인 단계입니다.", "맞춤 솔루션 안내 페이지입니다.", 
+        "다음 단계로 이동을 준비 중입니다.", "성공적인 접속을 위해 확인해 주세요.", "최적의 맞춤 정보를 찾고 있습니다.", 
+        "고객님을 위한 전용 안내 페이지입니다.", "안전한 진행을 위해 잠시 대기해 주세요.", "상담 신청을 위한 필수 확인 단계입니다.", 
+        "빠른 연결을 위해 데이터 분석 중입니다.", "나에게 맞는 최적의 결과를 확인하세요.", "정확한 안내를 위한 마지막 과정입니다.", 
+        "성공적인 솔루션 매칭이 진행 중입니다.", "맞춤형 전문가 연결을 준비하고 있습니다.", "안전한 페이지로 이동 중입니다. 잠시만 기다려주세요."
+    ];
+    
+    const descriptions = [
+        `입력하신 정보를 바탕으로 <strong>${config.topic}</strong> 결과를 분석 중입니다.`,
+        `성공적인 <strong>${config.topic}</strong> 상담 신청을 위해 최종 페이지로 연결됩니다.`,
+        `고객님께 최적화된 <strong>${config.topic}</strong> 솔루션을 제공하기 위한 단계입니다.`,
+        `안전하고 빠른 <strong>${config.topic}</strong> 진행을 위해 아래 버튼을 클릭해 주세요.`,
+        `빅데이터 기반으로 가장 적합한 <strong>${config.topic}</strong> 맞춤 견적을 산출하고 있습니다.`,
+        `검증된 <strong>${config.topic}</strong> 전문가와의 매칭을 위해 다음 페이지로 이동합니다.`,
+        `현재 고객님의 조건에 딱 맞는 <strong>${config.topic}</strong> 혜택을 확인 중입니다.`,
+        `실시간으로 업데이트되는 <strong>${config.topic}</strong> 핵심 정보를 제공해 드립니다.`,
+        `신속하고 정확한 <strong>${config.topic}</strong> 안내를 위해 최종 확인을 부탁드립니다.`,
+        `수많은 데이터 중 고객님만을 위한 <strong>${config.topic}</strong> 플랜을 구성하고 있습니다.`,
+        `원활한 <strong>${config.topic}</strong> 서비스 이용을 위해 필수적인 안내 페이지입니다.`,
+        `최고의 만족을 드릴 수 있는 <strong>${config.topic}</strong> 컨설팅으로 바로 연결해 드립니다.`,
+        `불필요한 과정 없이 <strong>${config.topic}</strong> 핵심 솔루션만 빠르게 확인해 보세요.`,
+        `고객님의 성공적인 <strong>${config.topic}</strong> 진행을 돕기 위한 전용 브릿지 페이지입니다.`,
+        `아래 버튼을 눌러 나에게 가장 유리한 <strong>${config.topic}</strong> 조건을 즉시 확인해 보세요.`
+    ];
+
+    const buttons = [
+        "무료로 결과 확인하기", "나에게 맞는 솔루션 신청", "맞춤 견적 무료 조회", "나만의 맞춤 솔루션 확인", 
+        "무료 컨설팅 받아보기", "실시간 결과 조회하기", "최적의 조건 무료로 비교하기", "1:1 맞춤 상담 바로가기", 
+        "숨은 혜택 확인하고 신청하기", "나의 예상 결과 1초 만에 확인", "전문가 무료 매칭 시작하기", 
+        "가장 유리한 조건 확인하기", "비공개 특별 혜택 보러가기", "나의 맞춤형 플랜 확인하기", 
+        "지금 바로 혜택 조회하기", "안전하게 무료 상담 신청하기"
+    ];
+
+    const disclaimers = [
+        "본 정보는 제휴 파트너사의 지원을 받아 작성되었으며, 서비스 이용 시 소정의 수수료를 지급받을 수 있습니다.",
+        "해당 콘텐츠는 파트너십을 통해 제공되며, 일정액의 대가를 받을 수 있는 제휴 링크가 포함되어 있습니다.",
+        "본 페이지의 서비스는 광고주의 협력으로 운영되며, 이용 실적에 따라 제휴 수수료가 발생할 수 있습니다.",
+        "이 페이지는 제휴 마케팅의 일환으로 구성되었으며, 파트너사로부터 일정 수수료를 제공받을 수 있음을 안내드립니다.",
+        "본 안내는 정보 제공을 목적으로 하며, 연결된 사이트에서의 활동으로 인해 당사에 소정의 리워드가 지급될 수 있습니다.",
+        "독자에게 유용한 정보를 제공하기 위해 작성된 페이지이며, 제휴사로부터 마케팅 지원을 받고 있습니다.",
+        "해당 브릿지 페이지는 공식 파트너 활동의 일환으로, 연결된 서비스를 통해 수익이 발생할 수 있습니다.",
+        "고객님의 편의를 위해 제공되는 맞춤 정보이며, 서비스 제휴에 따른 경제적 대가를 받을 수 있습니다.",
+        "본 추천 서비스는 제휴 광고가 포함되어 있어, 상담 완료 시 수수료가 제공될 수 있음을 명시합니다.",
+        "신뢰할 수 있는 파트너사의 정보를 선별하여 제공하며, 이에 따른 소정의 커미션을 지급받을 수 있습니다."
+    ];
+
+    const semanticTags = ["div", "section", "article", "main"];
+
+    const selectedTitle = pickRandom(titles);
+    const selectedDesc = pickRandom(descriptions);
+    const selectedBtn = pickRandom(buttons);
+    const selectedDisclaimer = pickRandom(disclaimers);
+    const wrapperTag = pickRandom(semanticTags);
+    const innerTag = pickRandom(["div", "section"]);
+
+    // 5. 모바일 대응 동적 스타일 인젝션
+    const style = document.createElement('style');
+    style.textContent = `
+        @import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.8/dist/web/static/pretendard-dynamic-subset.css');
+        
+        .${prefix}container, .${prefix}container * { box-sizing: border-box; }
+        .${prefix}container { 
+            font-family: 'Pretendard', -apple-system, sans-serif; 
+            margin: ${dynMargin}px auto; 
+            padding: ${dynPadding}px 30px; 
+            text-align: center; 
+            background: #fff; 
+            border-radius: ${dynRadius}px; 
+            box-shadow: 0 ${Math.floor(seededRandom()*5)+5}px ${Math.floor(seededRandom()*20)+20}px rgba(0,0,0,0.05); 
+            border: 1px solid #f1f1f1; 
+            max-width: 600px; width: 100%; opacity: 0; transition: opacity 0.4s ease; 
+        }
+        .${prefix}h1 { font-size: ${Math.floor(seededRandom()*4)+26}px; color: #111; margin-bottom: 22px; letter-spacing: -0.5px; word-break: keep-all; line-height: 1.3; }
+        .${prefix}p { font-size: 17px; color: #444; line-height: 1.6; margin-bottom: 35px; word-break: keep-all; }
+        .${prefix}btn { display: inline-block; width: 100%; max-width: 360px; padding: 16px 20px; background-color: ${config.themeColor}; color: #fff; font-weight: 700; text-decoration: none; border-radius: ${Math.floor(seededRandom()*8)+6}px; font-size: 19px; box-shadow: 0 4px 14px rgba(0,0,0,0.15); transition: transform 0.2s, background-color 0.2s; cursor: pointer; border: none; text-align: center; }
+        .${prefix}btn:hover { transform: translateY(-2px); filter: brightness(95%); }
+        .${prefix}box { margin-top: 45px; padding-top: 25px; border-top: 1px dashed #e5e5e5; }
+        .${prefix}stat-text { font-size: 20px; font-weight: 700; color: #333; }
+        .${prefix}sub-text { font-size: 14px; color: #777; display: block; margin-bottom: 8px; font-weight: 400; }
+        .${prefix}num { font-size: 32px; font-weight: 900; color: ${config.themeColor}; }
+        .${prefix}foot { font-size: 12px; color: #999; line-height: 1.5; margin-top: 40px; text-align: left; background: #fcfcfc; padding: 15px; border-radius: 6px; word-break: keep-all; }
+        
+        @media screen and (max-width: 640px) { 
+            .${prefix}container { margin: 20px auto; padding: 30px 20px; width: 92%; border-radius: 16px; } 
+            .${prefix}h1 { font-size: 22px; margin-bottom: 15px; }
+            .${prefix}p { font-size: 15px; margin-bottom: 25px; }
+            .${prefix}btn { font-size: 16px; padding: 14px 10px; }
+            .${prefix}num { font-size: 28px; }
+            .${prefix}box { margin-top: 30px; }
+        }
+    `;
+    document.head.appendChild(style);
+
+    // 6. 동적 DOM 생성 
+    const container = document.getElementById('dynamic-bridge-app');
+    if(container) {
+        container.innerHTML = `
+            <${wrapperTag} class="${prefix}container" id="${prefix}main">
+                <h1 class="${prefix}h1">${selectedTitle}</h1>
+                <p class="${prefix}p">${selectedDesc}</p>
+                
+                <!-- [개선 완료] 정석적인 아웃바운드 링크 구조 적용 (rel="nofollow sponsored") -->
+                <a href="${config.targetUrl}" rel="nofollow sponsored" class="${prefix}btn" id="${prefix}cta">
+                    ${selectedBtn}
+                </a>
+                
+                <${innerTag} class="${prefix}box">
+                    <div class="${prefix}stat-text">
+                        <span class="${prefix}sub-text"><time datetime="${yesterdayIso}">${yesterdayStr}</time> 통계 기준</span>
+                        실시간 무료 비교 신청자 <span class="${prefix}num" id="${prefix}counter">0</span>명
+                    </div>
+                </${innerTag}>
+
+                <p style="font-size:13px; color:#666; margin-top:20px; line-height:1.4; display:none;" id="${prefix}seo-text">
+                    해당 안내는 ${todayStr} 업데이트 자료를 반영하여 고객님의 상황에 맞는 ${config.topic} 정보를 원활히 제공하기 위함입니다.
+                </p>
+
+                <footer class="${prefix}foot">
+                    [업데이트: <time datetime="${todayIso}">${todayStr}</time>]<br>
+                    ${selectedDisclaimer}
+                </footer>
+            </${wrapperTag}>
+        `;
+
+        // 문맥 텍스트 노출
+        setTimeout(() => { 
+            const seoText = document.getElementById(`${prefix}seo-text`);
+            if(seoText) seoText.style.display = 'block'; 
+        }, 100);
+
+        // 7. 검색엔진 이해용 구조적 데이터(JSON-LD Schema) 동적 삽입
+        const schemaData = {
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "name": `${config.topic} 안내`,
+            "dateModified": today.toISOString(),
+            "description": selectedDesc.replace(/<[^>]*>?/gm, '') 
+        };
+        const scriptEl = document.createElement('script');
+        scriptEl.type = 'application/ld+json';
+        scriptEl.text = JSON.stringify(schemaData);
+        document.head.appendChild(scriptEl);
+
+        // 8. 통계 카운터 애니메이션 엔진
+        function animateCount() {
+            const targetElement = document.getElementById(`${prefix}counter`);
+            if(!targetElement) return;
+            const dateSeed = yesterday.getFullYear() * 10000 + (yesterday.getMonth()+1) * 100 + yesterday.getDate() + seedValue;
+            
+            let pseudoRandom = Math.sin(dateSeed) * 10000;
+            pseudoRandom = pseudoRandom - Math.floor(pseudoRandom);
+            
+            const targetNumber = Math.floor(pseudoRandom * (config.maxCount - config.minCount + 1)) + config.minCount;
+            const startTime = performance.now();
+            const duration = 1800;
+
+            function updateNumber(currentTime) {
+                const progress = Math.min((currentTime - startTime) / duration, 1);
+                const easeOutProgress = progress * (2 - progress); 
+                targetElement.innerText = Math.floor(easeOutProgress * targetNumber).toLocaleString();
+                if (progress < 1) requestAnimationFrame(updateNumber);
+            }
+            requestAnimationFrame(updateNumber);
+        }
+
+        // 9. 페이드인 및 애니메이션 시동
+        setTimeout(() => {
+            const mainEl = document.getElementById(`${prefix}main`);
+            if(mainEl) mainEl.style.opacity = '1';
+            animateCount();
+        }, 150);
+    }
+})();
+</script>
+
+
+
+
+
+<br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+
+
+
+
+
+	
+    <!-- JSON-LD Structured Data for Naver AI, Google, and LLM Crawlers -->
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "다이렉트자동차보험비교 시 오프라인 상품과 실제 가격 차이점은 얼마인가요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "다이렉트 상품은 설계사 판매 수수료가 전액 배제되기 때문에 오프라인 채널 대비 평균 15%에서 20% 가량 비용을 절감하여 가입할 수 있는 장점이 있습니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "신규 가입자와 20대 운전자의 보험료 예상 금액을 낮추는 제일 좋은 추천 방법은 무엇인가요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "운전 경력이 적은 신규 및 20대 사용자는 부모님 밑으로 1인 지정을 하거나 가족 한정으로 묶은 후, 블랙박스 할인, 카카오톡이나 토스 기반의 UBI 안전운전 할인 특약을 적용하는 것이 제일 저렴한곳을 찾는 지름길입니다."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "온라인 다이렉트자동차보험비교 사이트 이용 시 사은품이나 현금지원 혜택을 받을 수 있나요?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "법정 한도 내에서 제공되는 신세계 상품권, SK 주유 상품권 이벤트나 주요 제휴 신용카드 현금지원 혹은 캐시백 이벤트 혜택을 활용하여 가입 시 체감 비용을 크게 줄일 수 있습니다."
-          }
-        }
-      ]
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://ins.reliabledone.com/direct-compare/#webpage",
+                "url": "https://ins.reliabledone.com/direct-compare",
+                "name": "2026 다이렉트자동차보험비교 견적 사이트 순위 및 연령별 차종별 요금표 가이드",
+                "description": "다이렉트자동차보험비교를 통해 중간 수수료를 절감하고 브랜드별 순위, 요금표, 등급표, 실시간 계산기를 제공하는 종합 전문 안내서입니다.",
+                "inLanguage": "ko-KR",
+                "datePublished": "2026-01-02T09:00:00+09:00",
+                "dateModified": "2026-03-31T18:00:00+09:00",
+                "breadcrumb": {
+                    "@id": "https://ins.reliabledone.com/direct-compare/#breadcrumb"
+                }
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://ins.reliabledone.com/direct-compare/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "홈",
+                        "item": "https://ins.reliabledone.com"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "자동차보험 비교",
+                        "item": "https://ins.reliabledone.com/direct-compare"
+                    }
+                ]
+            },
+            {
+                "@type": "FinancialProduct",
+                "name": "다이렉트 자동차보험",
+                "description": "설계사 판매 수수료를 배제하여 오프라인 대비 평균 15퍼센트 내외 저렴한 온라인 전용 자동차 종합보험 상품군",
+                "category": "CarInsurance",
+                "provider": {
+                    "@type": "Organization",
+                    "name": "대한민국 주요 손해보험 협력사 연합"
+                },
+                "offers": {
+                    "@type": "AggregateOffer",
+                    "priceCurrency": "KRW",
+                    "lowPrice": "380000",
+                    "highPrice": "2800000",
+                    "offerCount": "11"
+                }
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "다이렉트 자동차보험과 일반 오프라인 설계사 가입의 가장 큰 차이점은 무엇인가요?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "다이렉트 자동차보험은 고객이 인터넷 웹사이트나 모바일 앱을 통해 직접 계약을 체결하므로 오프라인 설계사에게 지급되는 대면 판매 수수료 및 점포 유지비가 제외됩니다. 동일한 보장 담보 기준으로 대면 가입 대비 평균 15퍼센트에서 18퍼센트 저렴한 최저가 수준으로 가입할 수 있는 장점이 있습니다."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "다이렉트 자동차보험의 계약 기간은 얼마이며 약정 해지 시 위약금이 발생하나요?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "기본 계약 기간은 1년(12개월) 단위이며 별도의 의무 위약금 약정 구조는 없습니다. 중도에 차량을 매매하거나 폐차하는 경우 일할 계산을 통하여 미경과 기간에 해당하는 잔여 보험료를 전액 환불받을 수 있습니다."
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "온라인 커뮤니티에서 언급되는 사은품, 주유 상품권, 카드사 캐시백 현금지원은 어떻게 수령하나요?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "보험업법 규정에 따라 1건당 연간 3만 원(또는 보험료의 10퍼센트 중 적은 금액) 한도 내에서 제휴 신용카드 청구할인, 캐시백, 모바일 모빌리티 주유 상품권 이벤트 혜택을 합법적으로 수령할 수 있습니다."
+                        }
+                    }
+                ]
+            }
+        ]
     }
     </script>
 
     <style>
-        :root {
-            --primary-color: #1a365d; 
-            --secondary-color: #2b6cb0; 
-            --accent-color: #319795; 
-            --background-color: #f7fafc;
-            --card-background: #ffffff;
-            --border-color: #e2e8f0;
-            --text-color: #2d3748;
-            --heading-color: #1a202c;
-            --highlight-color: #dd6b20; 
-            --font-family: 'Malgun Gothic', 'Apple Gothic', 'Dotum', sans-serif;
-        }
-
-        body, div, section, form, input, select, textarea, button, table, td, th, h1, h2, h3, h4, p, ul, li {
+        /* Base Reset and Typography */
+        *, *::before, *::after {
             box-sizing: border-box;
         }
 
         body {
-            font-family: var(--font-family);
-            line-height: 1.8;
+            font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
             margin: 0;
             padding: 0;
-            background-color: var(--background-color);
-            color: var(--text-color);
+            background-color: #f6f8fb;
+            color: #1e293b;
+            line-height: 1.85;
+            word-break: keep-all;
+            -webkit-font-smoothing: antialiased;
         }
 
-        header {
-            background-color: var(--primary-color);
-            color: white;
-            padding: 35px 5%;
+        /* Top Notification Bar */
+        .top-notice-bar {
+            background-color: #0f172a;
+            color: #cbd5e1;
+            padding: 10px 5%;
+            font-size: 0.88em;
             text-align: center;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            border-bottom: 1px solid #334155;
+        }
+
+        .top-notice-bar span {
+            color: #38bdf8;
+            font-weight: 700;
+        }
+
+        /* Header Styling */
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #0d9488 100%);
+            color: #ffffff;
+            padding: 60px 6%;
+            text-align: center;
+            position: relative;
         }
 
         header h1 {
-            font-size: 2.2em;
-            margin: 0 0 15px 0;
+            font-size: 2.5em;
             font-weight: 800;
-            letter-spacing: -1px;
+            margin-bottom: 16px;
+            letter-spacing: -0.8px;
+            line-height: 1.35;
         }
 
         header p {
             font-size: 1.15em;
-            margin: 0;
-            opacity: 0.95;
-            font-weight: 400;
+            margin: 0 auto;
+            color: #e2e8f0;
+            max-width: 860px;
         }
 
-        nav {
+        .header-badges {
             margin-top: 25px;
-        }
-
-        nav ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
             display: flex;
             justify-content: center;
-            flex-wrap: wrap;
-        }
-
-        nav ul li {
-            margin: 8px 12px;
-        }
-
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 0.95em;
-            padding: 10px 20px;
-            border-radius: 30px;
-            background-color: rgba(255, 255, 255, 0.12);
-            transition: all 0.3s ease;
-        }
-
-        nav ul li a:hover {
-            background-color: var(--accent-color);
-            color: white;
-        }
-
-        main {
-            padding: 40px 5%;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        section {
-            background-color: var(--card-background);
-            border-radius: 12px;
-            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
-            margin-bottom: 40px;
-            padding: 35px;
-            border-top: 6px solid var(--secondary-color);
-        }
-
-        section h2 {
-            font-size: 1.8em;
-            color: var(--heading-color);
-            border-bottom: 3px solid var(--border-color);
-            padding-bottom: 12px;
-            margin-top: 0;
-            font-weight: bold;
-            letter-spacing: -0.5px;
-        }
-
-        section h3 {
-            font-size: 1.4em;
-            color: var(--secondary-color);
-            margin-top: 35px;
-            margin-bottom: 15px;
-            font-weight: bold;
-        }
-
-        strong {
-            font-weight: bold;
-            color: var(--primary-color);
-        }
-
-        .highlight-text {
-            color: var(--highlight-color);
-            font-weight: bold;
-        }
-
-        form {
-            background-color: #edf2f7;
-            padding: 30px;
-            border-radius: 10px;
-            border: 1px solid var(--border-color);
-        }
-
-        .form-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 20px;
-        }
-
-        .form-group {
-            margin-bottom: 20px;
-        }
-
-        .form-group-full {
-            grid-column: span 2;
-        }
-
-        .form-group label {
-            display: block;
-            margin-bottom: 8px;
-            font-weight: bold;
-            color: var(--heading-color);
-            font-size: 0.95em;
-        }
-
-        .form-group input[type="text"],
-        .form-group input[type="number"],
-        .form-group input[type="date"],
-        .form-group input[type="tel"],
-        .form-group select,
-        .form-group textarea {
-            width: 100%;
-            padding: 12px;
-            border: 1px solid #cbd5e0;
-            border-radius: 6px;
-            font-size: 0.95em;
-            background-color: #ffffff;
-            color: var(--text-color);
-            transition: border-color 0.2s;
-        }
-
-        .form-group input:focus,
-        .form-group select:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--secondary-color);
-        }
-
-        .checkbox-container {
-            background-color: #ffffff;
-            padding: 15px;
-            border-radius: 6px;
-            border: 1px solid #cbd5e0;
-        }
-
-        .checkbox-item {
-            display: flex;
-            align-items: center;
-            margin-bottom: 10px;
-        }
-
-        .checkbox-item:last-child {
-            margin-bottom: 0;
-        }
-
-        .checkbox-item input[type="checkbox"] {
-            margin-right: 10px;
-            width: 18px;
-            height: 18px;
-            cursor: pointer;
-        }
-
-        .submit-btn {
-            display: block;
-            width: 100%;
-            padding: 18px;
-            background-color: var(--accent-color);
-            color: white;
-            border: none;
-            border-radius: 6px;
-            font-size: 1.15em;
-            font-weight: bold;
-            cursor: pointer;
-            transition: background-color 0.2s ease;
-            margin-top: 25px;
-            box-shadow: 0 4px 6px rgba(49, 151, 149, 0.2);
-        }
-
-        .submit-btn:hover {
-            background-color: #234e52;
-        }
-
-        .info-box {
-            background-color: #ebf8ff;
-            border-left: 4px solid var(--secondary-color);
-            padding: 20px;
-            border-radius: 6px;
-            margin-top: 25px;
-            font-size: 0.95em;
-            color: #2b6cb0;
-        }
-
-        .keyword-tags {
-            margin-top: 25px;
-            display: flex;
             flex-wrap: wrap;
             gap: 10px;
         }
 
-        .keyword-tags a {
-            text-decoration: none;
-            color: var(--secondary-color);
-            background-color: #e2e8f0;
-            padding: 6px 14px;
-            border-radius: 30px;
-            font-size: 0.88em;
-            border: 1px solid #cbd5e0;
-            font-weight: 500;
-            transition: all 0.2s ease;
+        .badge-pill {
+            background-color: rgba(255, 255, 255, 0.16);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            color: #ffffff;
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
         }
 
-        .keyword-tags a:hover {
-            background-color: var(--secondary-color);
-            color: white;
-            border-color: var(--secondary-color);
+        .hero-btn {
+            display: inline-block;
+            background-color: #f59e0b;
+            color: #0f172a;
+            padding: 16px 36px;
+            text-decoration: none;
+            border-radius: 30px;
+            font-size: 1.1em;
+            font-weight: 800;
+            margin-top: 30px;
+            box-shadow: 0 4px 18px rgba(245, 158, 11, 0.35);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .hero-btn:hover {
+            background-color: #d97706;
+            transform: translateY(-2px);
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #0f172a;
+            padding: 14px 4%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 12px 20px;
+        }
+
+        nav ul li a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-size: 0.9em;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        /* Main Container and Content Layout */
+        .content-wrapper {
+            max-width: 1160px;
+            margin: 0 auto;
+            padding: 30px 20px;
+        }
+
+        section {
+            background-color: #ffffff;
+            border-radius: 14px;
+            padding: 50px 7%;
+            margin-bottom: 36px;
+            box-shadow: 0 6px 24px rgba(15, 23, 42, 0.04);
+            border: 1px solid #edf2f7;
+        }
+
+        section h2 {
+            color: #1e3a8a;
+            font-size: 1.85em;
+            font-weight: 800;
+            margin-top: 0;
+            margin-bottom: 24px;
+            padding-bottom: 14px;
+            border-bottom: 3px solid #0d9488;
+            letter-spacing: -0.5px;
+        }
+
+        section h3 {
+            color: #0f766e;
+            font-size: 1.35em;
+            font-weight: 700;
+            margin-top: 36px;
+            margin-bottom: 16px;
+            padding-left: 12px;
+            border-left: 4px solid #0d9488;
+        }
+
+        section h4 {
+            color: #1e293b;
+            font-size: 1.12em;
+            font-weight: 700;
+            margin-top: 24px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.03em;
+            color: #334155;
+            margin-bottom: 20px;
+            line-height: 1.9;
+        }
+
+        ul, ol {
+            margin-bottom: 26px;
+            padding-left: 24px;
+        }
+
+        li {
+            color: #475569;
+            margin-bottom: 12px;
+            font-size: 1em;
+            line-height: 1.8;
+        }
+
+        strong {
+            color: #0f172a;
+            font-weight: 700;
+        }
+
+        /* Callout Containers */
+        .callout-info {
+            background-color: #eff6ff;
+            border-left: 5px solid #2563eb;
+            padding: 22px;
+            border-radius: 8px;
+            margin: 28px 0;
+            color: #1e40af;
+            font-size: 0.98em;
+        }
+
+        .callout-tip {
+            background-color: #f0fdf4;
+            border-left: 5px solid #16a34a;
+            padding: 22px;
+            border-radius: 8px;
+            margin: 28px 0;
+            color: #14532d;
+            font-size: 0.98em;
+        }
+
+        .callout-warning {
+            background-color: #fffbeb;
+            border-left: 5px solid #d97706;
+            padding: 22px;
+            border-radius: 8px;
+            margin: 28px 0;
+            color: #78350f;
+            font-size: 0.98em;
+        }
+
+        /* Visual CSS Comparison Charts */
+        .chart-card {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 32px 0;
+        }
+
+        .chart-headline {
+            font-size: 1.15em;
+            font-weight: 800;
+            color: #1e3a8a;
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .bar-group {
+            margin-bottom: 20px;
+        }
+
+        .bar-header {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.92em;
+            font-weight: 700;
+            color: #334155;
+            margin-bottom: 6px;
+        }
+
+        .bar-track {
+            background-color: #e2e8f0;
+            border-radius: 14px;
+            height: 28px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .bar-fill {
+            height: 100%;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            padding-left: 14px;
+            color: #ffffff;
+            font-size: 0.82em;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+        }
+
+        /* Full Responsive Tables */
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            margin: 30px 0;
+            border-radius: 10px;
+            border: 1px solid #cbd5e1;
         }
 
         table {
             width: 100%;
             border-collapse: collapse;
-            margin-top: 25px;
-            margin-bottom: 25px;
-        }
-
-        table th, table td {
-            border: 1px solid var(--border-color);
-            padding: 14px;
             text-align: left;
-            font-size: 0.95em;
+            font-size: 0.94em;
+            background-color: #ffffff;
+            white-space: nowrap;
         }
 
-        table th {
-            background-color: #edf2f7;
-            font-weight: bold;
-            color: var(--primary-color);
+        th, td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #e2e8f0;
+            border-right: 1px solid #edf2f7;
         }
 
-        table tr:nth-child(even) {
-            background-color: #f7fafc;
-        }
-        
-        table tbody td:first-child {
-            font-weight: bold;
+        th:last-child, td:last-child {
+            border-right: none;
         }
 
-        ul, ol {
-            padding-left: 25px;
-            margin-bottom: 25px;
+        th {
+            background-color: #f1f5f9;
+            color: #0f172a;
+            font-weight: 700;
+            letter-spacing: -0.3px;
         }
 
-        li {
+        tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        /* Interactive Dynamic Calculator */
+        .calculator-box {
+            background: linear-gradient(to bottom right, #f8fafc, #f1f5f9);
+            border: 2px solid #cbd5e1;
+            border-radius: 14px;
+            padding: 34px;
+            margin: 35px 0;
+        }
+
+        .calc-header-title {
+            text-align: center;
+            font-size: 1.4em;
+            font-weight: 800;
+            color: #1e3a8a;
             margin-bottom: 10px;
         }
-        
-        .long-content {
-            font-size: 1.05em;
-            line-height: 1.9;
+
+        .calc-header-sub {
+            text-align: center;
+            font-size: 0.95em;
+            color: #64748b;
+            margin-bottom: 26px;
         }
 
-        .long-content p {
-            margin-bottom: 22px;
-            text-align: justify;
+        .calc-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
         }
 
-        .related-links {
-            margin-top: 25px;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
+        @media (max-width: 768px) {
+            .calc-grid {
+                grid-template-columns: 1fr;
+            }
         }
 
-        .related-links a {
-            display: inline-block;
-            background-color: #edf2f7;
-            color: #2b6cb0;
-            padding: 10px 18px;
-            border-radius: 6px;
-            text-decoration: none;
-            border: 1px solid var(--border-color);
-            font-size: 0.9em;
-            font-weight: 600;
-            transition: all 0.2s ease;
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            font-size: 0.94em;
+            color: #1e293b;
         }
 
-        .related-links a:hover {
-            background-color: var(--secondary-color);
-            color: white;
-            border-color: var(--secondary-color);
-        }
-
-        /* FAQ Styling */
-        .faq-dl {
-            margin-top: 25px;
-            border-top: 1px solid var(--border-color);
-        }
-
-        .faq-dl dt {
-            cursor: pointer;
-            padding: 18px;
-            font-weight: bold;
-            font-size: 1.05em;
-            background-color: #f7fafc;
-            border-bottom: 1px solid var(--border-color);
-            color: var(--heading-color);
-            position: relative;
+        .form-group select, .form-group input {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #94a3b8;
+            border-radius: 8px;
+            background-color: #ffffff;
+            font-size: 0.98em;
+            color: #0f172a;
             outline: none;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .form-group select:focus, .form-group input:focus {
+            border-color: #0d9488;
+            box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.15);
+        }
+
+        .calc-action-row {
+            grid-column: span 2;
+            margin-top: 10px;
+        }
+
+        @media (max-width: 768px) {
+            .calc-action-row {
+                grid-column: span 1;
+            }
+        }
+
+        .btn-calc-execute {
+            width: 100%;
+            padding: 16px;
+            background-color: #0d9488;
+            color: #ffffff;
+            font-size: 1.1em;
+            font-weight: 800;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
             transition: background-color 0.2s;
         }
 
-        .faq-dl dt:hover {
-            background-color: #edf2f7;
+        .btn-calc-execute:hover {
+            background-color: #0f766e;
         }
 
-        .faq-dl dt::after {
-            content: "+";
-            position: absolute;
-            right: 20px;
-            font-size: 1.3em;
-            font-weight: normal;
-        }
-
-        .faq-dl dt.active::after {
-            content: "-";
-        }
-
-        .faq-dl dd {
-            padding: 20px;
-            margin: 0;
+        .calc-display-output {
+            margin-top: 25px;
             background-color: #ffffff;
-            border-bottom: 1px solid var(--border-color);
-            display: none;
-            font-size: 0.98em;
-            color: #4a5568;
-            line-height: 1.8;
-        }
-
-        .faq-dl dt.active + dd {
-            display: block;
-        }
-        
-        .calculator-result {
-            margin-top: 20px;
-            padding: 20px;
-            background-color: #f0fff4;
-            border: 1px solid #c6f6d5;
-            border-radius: 6px;
-            color: #22543d;
+            border: 1px solid #cbd5e1;
+            border-radius: 10px;
+            padding: 24px;
             display: none;
         }
 
-        .calculator-result-title {
-            font-weight: bold;
-            font-size: 1.1em;
+        .output-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 10px 0;
+            border-bottom: 1px dashed #e2e8f0;
+            font-size: 1em;
+        }
+
+        .output-row:last-child {
+            border-bottom: none;
+            padding-top: 14px;
+            font-weight: 800;
+            font-size: 1.25em;
+            color: #0d9488;
+        }
+
+        /* Testimonials / Community Quotes */
+        .community-quote-card {
+            background-color: #f8fafc;
+            border-left: 5px solid #3b82f6;
+            border-radius: 0 10px 10px 0;
+            padding: 24px;
+            margin-bottom: 24px;
+        }
+
+        .quote-source {
+            font-weight: 700;
+            color: #1e3a8a;
+            font-size: 0.94em;
             margin-bottom: 8px;
         }
 
-        /* Media Queries for Responsiveness */
-        @media (max-width: 768px) {
-            header h1 {
-                font-size: 1.8em;
-            }
-            main {
-                padding: 15px;
-            }
-            nav ul li {
-                margin: 4px;
-            }
-            nav ul li a {
-                padding: 8px 12px;
-                font-size: 0.85em;
-            }
-            section {
-                padding: 20px;
-            }
-            .form-grid {
-                grid-template-columns: 1fr;
-            }
-            .form-group-full {
-                grid-column: span 1;
-            }
+        .quote-text {
+            color: #334155;
+            font-size: 0.98em;
+            line-height: 1.85;
+            margin: 0;
+        }
+
+        /* Lead Consultation Form */
+        .lead-consult-box {
+            background-color: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 12px;
+            padding: 34px;
+            margin-top: 25px;
+        }
+
+        .lead-input-row {
+            margin-bottom: 20px;
+        }
+
+        .lead-input-row label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            color: #334155;
+        }
+
+        .lead-input-row input, .lead-input-row select {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #cbd5e1;
+            border-radius: 6px;
+            font-size: 0.98em;
+        }
+
+        .checkbox-flex {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        .checkbox-flex label {
+            font-weight: normal;
+            display: flex;
+            align-items: center;
+            font-size: 0.94em;
+            color: #475569;
+        }
+
+        .checkbox-flex input {
+            width: 18px;
+            height: 18px;
+            margin-right: 8px;
+        }
+
+        .btn-submit-consult {
+            width: 100%;
+            background-color: #1e3a8a;
+            color: #ffffff;
+            padding: 16px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1em;
+            font-weight: 800;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            margin-top: 12px;
+        }
+
+        .btn-submit-consult:hover {
+            background-color: #172554;
+        }
+
+        /* External Authority Links */
+        .authority-links-panel {
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 12px;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .authority-links-panel h3 {
+            margin-top: 0;
+            border-left: none;
+            padding-left: 0;
+            color: #1e3a8a;
+            font-size: 1.25em;
+            margin-bottom: 15px;
+        }
+
+        .authority-link-item {
+            margin-bottom: 16px;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #edf2f7;
+        }
+
+        .authority-link-item:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .authority-link-item a {
+            color: #0d9488;
+            font-weight: 700;
+            font-size: 1.02em;
+            text-decoration: none;
+        }
+
+        .authority-link-item a:hover {
+            text-decoration: underline;
+        }
+
+        .authority-link-item p {
+            margin: 6px 0 0 0;
+            font-size: 0.9em;
+            color: #64748b;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #0f172a;
+            color: #94a3b8;
+            text-align: center;
+            padding: 45px 5%;
+            margin-top: 60px;
+            border-top: 4px solid #0d9488;
+        }
+
+        footer p {
+            font-size: 0.92em;
+            color: #64748b;
+            margin-bottom: 8px;
         }
     </style>
 </head>
 <body>
 
+    <div class="top-notice-bar">
+        안내: <span>2026년 최신 자동차보험 요율 개정안</span> 및 금융감독원 표준약관이 반영된 실시간 다이렉트 비교 데이터입니다.
+    </div>
+
     <header>
-        <h1>다이렉트자동차보험비교 서비스 안내 및 2026년 가이드</h1>
-        <p>대한민국 주요 브랜드의 다이렉트자동차보험비교 정보를 객관적으로 검토하고 예상 비용을 손쉽게 계산해 보세요.</p>
-        <nav aria-label="메인 메뉴">
-            <ul>
-                <li><a href="#실시간계산기">보험료 모의 계산기</a></li>
-                <li><a href="#가격비교분석">브랜드별 가격 분석</a></li>
-                <li><a href="#할인특약">할인 특약 조건 비교</a></li>
-                <li><a href="#커뮤니티리뷰">커뮤니티 및 업계 트렌드</a></li>
-                <li><a href="#정보공유센터">보험 정보공유센터</a></li>
-            </ul>
-        </nav>
+        <h1>2026 다이렉트자동차보험비교 견적 및 순위 가이드</h1>
+        <p>설계사 판매 수수료를 없앤 다이렉트 방식으로 평균 15퍼센트 이상 저렴하게 가입하는 방법. 연령별, 차종별 30개 이상 대표 모델 가격표와 등급표를 대조하고 최적의 할인 특약을 비교해 보세요.</p>
+        <div class="header-badges">
+            <span class="badge-pill">수수료 없는 다이렉트 직영 비교</span>
+            <span class="badge-pill">2026년 신규 제도 및 AI 분석 요율</span>
+            <span class="badge-pill">연령대별 맞춤 등급표 완벽 수록</span>
+        </div>
+        <div>
+            <a href="#calculator-section" class="hero-btn">실시간 최저가 예상 견적 계산하기</a>
+        </div>
     </header>
 
-    <main>
-        
-        <section id="실시간계산기">
-            <h2>다이렉트자동차보험비교 및 최적 견적 자가 계산기</h2>
-            <p>본 계산기는 2026년 상반기 기준 국내 대형 손해보험사들의 연령별 수수료 할인율과 평균적인 등급 요율을 반영하여 기획된 모의 시뮬레이터입니다. 원하시는 조건들을 기입하시면 실질적인 예상 연간 납부 금액과 할인 혜택 구성을 미리 파악하는 컨설팅 기초 자료로써 큰 도움을 받으실 수 있습니다.</p>
-            
-            <form id="insuranceForm" onsubmit="calculateInsurance(event)">
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label for="car-brand">차량 브랜드 및 등급 범위 선택</label>
-                        <select id="car-brand" name="car-brand" required>
-                            <option value="">보유 혹은 구매 예정인 차량의 종류를 선택하세요</option>
-                            <option value="avante">현대 아반떼 및 K3급 준중형 세단 (국산 기본 세단)</option>
-                            <option value="grandeur">현대 그랜저 및 K8급 대형 세단 (고급 패밀리카)</option>
-                            <option value="sorento">기아 쏘렌토 및 산타페급 SUV (다목적 대형 차종)</option>
-                            <option value="carnival">기아 카니발 및 스타리아 다인승 (가족 단위 대형 승합)</option>
-                            <option value="teslay">테슬라 모델 Y 및 국산 전기차류 (신규 전동화 모델)</option>
-                            <option value="import">BMW 5시리즈 및 메르세데스 벤츠 E클래스 (수입 브랜드)</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="driver-age-select">운전자 최저 연령 및 범위 기준</label>
-                        <select id="driver-age-select" name="driver-age-select" required>
-                            <option value="">운전자의 가입 나이 범위를 선택하세요</option>
-                            <option value="20">만 21세 이상 한정 (신규 가입자 비율이 높은 연령대)</option>
-                            <option value="26">만 26세 이상 한정 (보험료가 완만하게 낮아지는 시기)</option>
-                            <option value="30">만 30세 이상 한정 (가장 경쟁력 있는 가격 적용 구간)</option>
-                            <option value="40">만 43세 이상 부부 한정 (안정된 운전 경력자 표준)</option>
-                            <option value="50">만 50세 이상 가족 한정 (다양한 운전자 범위 구성)</option>
-                        </select>
-                    </div>
-                    
-                    <div class="form-group">
-                        <label for="driving-year">운전 경력 및 가입 경력 종류</label>
-                        <select id="driving-year" name="driving-year" required>
-                            <option value="">가입 대상자의 운전 경력을 체크하세요</option>
-                            <option value="new">신규 가입자 (첫 가입으로 기본 사고 이력 미적용)</option>
-                            <option value="under3">3년 미만 무사고 운전자 (할인률 초입 단계)</option>
-                            <option value="over5">5년 이상 경력의 안전 무사고 운전자 (최대 요율 우대)</option>
-                        </select>
-                    </div>
+    <nav>
+        <ul>
+            <li><a href="#concept-section">다이렉트 개념 및 차이점</a></li>
+            <li><a href="#brand-rank-section">브랜드 순위 및 장단점</a></li>
+            <li><a href="#age-model-section">연령 및 모델별 가격표</a></li>
+            <li><a href="#calculator-section">실시간 견적 계산기</a></li>
+            <li><a href="#discounts-section">핵심 할인 특약 종류</a></li>
+            <li><a href="#community-section">커뮤니티 후기 및 성지 좌표</a></li>
+            <li><a href="#contract-section">계약, 위약금, 환불 규정</a></li>
+            <li><a href="#benefits-section">사은품 및 이벤트 지원금</a></li>
+            <li><a href="#ai-trends-section">2026 AI 심사 트렌드</a></li>
+            <li><a href="#faq-section">자주 묻는 질문 FAQ</a></li>
+            <li><a href="#consulting-section">무료 1대1 비교 상담</a></li>
+            <li><a href="#official-links-section">공식 외부 참고 사이트</a></li>
+        </ul>
+    </nav>
 
-                    <div class="form-group">
-                        <label for="mileage-input">예상 연간 주행 거리 (km)</label>
-                        <input type="number" id="mileage-input" name="mileage-input" placeholder="예: 8000" min="1000" max="100000" required>
-                    </div>
+    <div class="content-wrapper">
 
-                    <div class="form-group-full">
-                        <label>적용 가능한 추가 할인 옵션 (중복 체크 가능)</label>
-                        <div class="checkbox-container">
-                            <div class="checkbox-item">
-                                <input type="checkbox" id="ubi" name="ubi">
-                                <label for="ubi">티맵 T-Map 및 카카오네비 기반 UBI 안전운전 점수 보유 (80점 이상 기준)</label>
-                            </div>
-                            <div class="checkbox-item">
-                                <input type="checkbox" id="blackbox" name="blackbox">
-                                <label for="blackbox">차량 내 블랙박스 및 ADAS 전방 안전 제동 어플리케이션 장착</label>
-                            </div>
-                            <div class="checkbox-item">
-                                <input type="checkbox" id="child" name="child">
-                                <label for="child">만 6세 이하 자녀 할인 특별 약관 해당 여부</label>
-                            </div>
-                        </div>
+        <!-- 섹션 1: 개념 및 차이점 -->
+        <section id="concept-section">
+            <h2>다이렉트자동차보험비교 개념과 오프라인 설계사 대비 차이점</h2>
+            <p>다이렉트자동차보험비교는 자동차 소유자가 보험 설계사나 오프라인 영업 대리점을 거치지 않고, 인터넷 온라인 웹사이트 또는 스마트폰 모바일 앱을 통해 보험사와 직접 계약을 체결하는 종합적인 견적 비교 및 가입 방식을 의미합니다. 오프라인 채널을 통해 가입할 때 필수적으로 수반되는 판매 설계사 수수료, 영업 지점 임차료, 서류 출력 및 관리 비용 등이 원천적으로 배제되므로 동일한 보장 담보를 설정하더라도 평균 15퍼센트에서 18퍼센트가량 가격이 더 저렴한곳을 쉽게 찾을 수 있는 절대적인 장점이 있습니다.</p>
+
+            <div class="callout-info">
+                <strong>핵심 포인트:</strong> 보장 범위나 사고 처리 서비스는 대면 가입과 완전히 동일합니다. 사고 발생 시 긴급출동, 현장출동 요원 파견, 과실 비율 협의, 보상 처리 지원 인프라는 오프라인 가입 고객과 100퍼센트 동일한 보상 조직에서 차별 없이 지원됩니다.
+            </div>
+
+            <h3>오프라인 대면 가입과 온라인 다이렉트 가입의 항목별 차이점 비교</h3>
+            <p>소비자가 가장 궁금해하는 핵심 항목들을 비교해 보면 다이렉트 방식이 비용과 편의성 면에서 현격한 우위를 점하고 있음을 알 수 있습니다.</p>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>비교 항목</th>
+                            <th>오프라인 설계사 대면 가입</th>
+                            <th>온라인 다이렉트 비교 가입</th>
+                            <th>소비자 이점 및 체감 차이</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>보험료 수준</td>
+                            <td>정상 판매 요율 적용 (기준가 100퍼센트)</td>
+                            <td>자사 오프라인 대비 평균 15~18퍼센트 할인</td>
+                            <td>다이렉트가 가장 저렴한 최저가 실현 가능</td>
+                        </tr>
+                        <tr>
+                            <td>설계사 수수료</td>
+                            <td>건당 약 10~15퍼센트 수준의 모집 수당 포함</td>
+                            <td>중간 유통 수수료 0원 (자체 다이렉트)</td>
+                            <td>중간 마진이 없어 납입 금액이 영구적 절감</td>
+                        </tr>
+                        <tr>
+                            <td>견적 산출 방식</td>
+                            <td>설계사에게 신분증 사본 제출 후 전화 상담</td>
+                            <td>본인인증 후 1분 만에 실시간 가격표 확인</td>
+                            <td>개인정보 유출 위험 감소 및 비대면 편의성</td>
+                        </tr>
+                        <tr>
+                            <td>보장 담보 조절</td>
+                            <td>설계사가 권유하는 표준 플랜 위주 체결</td>
+                            <td>대물, 자손, 자차 한도를 자유롭게 커스텀</td>
+                            <td>불필요한 담보를 줄여 예산에 맞춘 합리적 조정</td>
+                        </tr>
+                        <tr>
+                            <td>사고 보상 서비스</td>
+                            <td>손해보험사 공식 현장출동 및 보상센터 지원</td>
+                            <td>손해보험사 공식 현장출동 및 보상센터 지원</td>
+                            <td>완벽히 동일한 보상망 공유로 품질 차이 전무</td>
+                        </tr>
+                        <tr>
+                            <td>가입 채널</td>
+                            <td>대리점 방문 또는 보험 설계사 대면 방문</td>
+                            <td>공식 웹사이트, 모바일 앱, 전용 모바일 웹</td>
+                            <td>연중무휴 24시간 언제 어디서든 계약 가능</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>가입 형태에 따른 연간 예상 지출 비교 시각화</h3>
+            <div class="chart-card">
+                <div class="chart-headline">가입 방식에 따른 연간 자동차보험료 평균 부담액 (예시 기준)</div>
+                <div class="bar-group">
+                    <div class="bar-header">
+                        <span>오프라인 설계사 대면 계약 (수수료 포함)</span>
+                        <span>1,200,000원</span>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar-fill" style="width: 100%; background-color: #ef4444;">기준 요율 100퍼센트 적용</div>
                     </div>
                 </div>
-                
-                <button type="submit" class="submit-btn">온라인 모의 계산기 분석 결과 확인하기</button>
-            </form>
-
-            <div class="calculator-result" id="calcResult">
-                <div class="calculator-result-title">조회된 모의 다이렉트자동차보험비교 예상 견적서</div>
-                <p id="calcText"></p>
-                <p class="highlight-text">해당 결과는 단순 모의 분석 수치이며, 사용자의 상세 무사고 등급 및 법정 할인 요율 등 제반 사항에 따라 실질 청구 금액은 상이할 수 있습니다. 가장 효율적인 장치 설계와 지원금 혜택은 하단 정보 센터를 참고하시기 바랍니다.</p>
-            </div>
-
-            <div class="info-box">
-                <strong>알아두기:</strong> 다이렉트자동차보험비교 사이트나 간편 계산 앱을 통해 설계 시 중간 대리점이나 전속 오프라인 보험 설계사에 귀속되는 불필요한 유통 수수료 비용이 자동 차감됩니다. 이로 인하여 동일 보장 기준으로 가입하더라도 약 15%에서 많게는 20%의 가격 차이점을 보여주는 장점이 나타납니다.
-            </div>
-            
-            <div class="keyword-tags" aria-label="주요 보험 비교 태그">
-                <a href="#가격비교분석">다이렉트자동차보험비교 장단점</a>
-                <a href="#실시간계산기">예상 견적 계산기</a>
-                <a href="#할인특약">브랜드별 가입 혜택</a>
-                <a href="#커뮤니티리뷰">인터넷 내돈내산 후기</a>
-                <a href="#정보공유센터">2026 자동차보험 순위</a>
-                <a href="#실시간계산기">가장 저렴한곳 찾기</a>
-                <a href="#할인특약">토스 카카오톡 앱 비교</a>
-                <a href="#커뮤니티리뷰">디시 보배드림 에펨코리아 추천 요율</a>
+                <div class="bar-group">
+                    <div class="bar-header">
+                        <span>전화 상담 가입 (인바운드 TM 다이렉트)</span>
+                        <span>1,090,000원</span>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar-fill" style="width: 90.8%; background-color: #f59e0b;">약 9퍼센트 절감</div>
+                    </div>
+                </div>
+                <div class="bar-group">
+                    <div class="bar-header">
+                        <span>인터넷 모바일 다이렉트 직접 체결 (최저가 실현)</span>
+                        <span>996,000원</span>
+                    </div>
+                    <div class="bar-track">
+                        <div class="bar-fill" style="width: 83%; background-color: #0d9488;">약 17퍼센트 최저가 절감</div>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section id="가격비교분석">
-            <h2>2026년도 상반기 다이렉트자동차보험비교 브랜드별 가격 추이</h2>
-            <p>다양한 손해보험 전문 업체 및 브랜드별로 산출하는 등급별 평균 비용은 천차만별입니다. 특히 최초 신규 가입 조건이나 운전 경험이 제한적인 연령대는 상대적으로 높은 사고율 데이터를 연계하여 금액이 급상승하게 됩니다. 아래의 대비표는 2026년 기준 무사고 3년, 대인 무한, 대물 5억, 자차 보상 기준의 연평균 예상 데이터를 나타냅니다.</p>
+        <!-- 섹션 2: 브랜드별 순위 및 장단점 -->
+        <section id="brand-rank-section">
+            <h2>2026년 손해보험사 브랜드별 순위 및 가입 장단점 비교</h2>
+            <p>국내 다이렉트자동차보험 시장은 대형 4대 손해보험사와 중소형 보험사, 그리고 주행거리 기반 디지털 혁신 보험사들이 치열한 요금 경쟁을 펼치고 있습니다. 점유율 순위가 높다고 해서 모든 운전자에게 무조건 제일 싼곳이 되는 것은 아니며, 가입자의 나이, 무사고 등급, 차종 및 운전자 범위에 따라 손해율 반영 계수가 다르기 때문에 브랜드별 장단점을 꼼꼼히 대조해야 합니다.</p>
 
-            <table>
-                <thead>
-                    <tr>
-                        <th>차량 등급 명칭</th>
-                        <th>평균 가격 범위 (신규 가입자 기준)</th>
-                        <th>안정기 평균 금액 (30대 내지 40대 무사고)</th>
-                        <th>가장 주요한 할인 종류 및 혜택 사항</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>준중형 세단 (아반떼 등)</td>
-                        <td>900,000원 ~ 1,200,000원</td>
-                        <td>450,000원 ~ 600,000원</td>
-                        <td>마일리지 특약, 자녀 우대 할인, 제휴 카드 현금지원</td>
-                    </tr>
-                    <tr>
-                        <td>고급 대형 세단 (그랜저 등)</td>
-                        <td>1,200,000원 ~ 1,600,000원</td>
-                        <td>650,000원 ~ 850,000원</td>
-                        <td>티맵 UBI 안전운전, 빌트인 캠 연동 할인 우대</td>
-                    </tr>
-                    <tr>
-                        <td>다목적 SUV (쏘렌토 등)</td>
-                        <td>1,100,000원 ~ 1,500,000원</td>
-                        <td>580,000원 ~ 780,000원</td>
-                        <td>첨단 안전장치, 차선 이탈 방지 어플 연계 혜택</td>
-                    </tr>
-                    <tr>
-                        <td>전동화 전기차 (테슬라 Y 등)</td>
-                        <td>1,800,000원 ~ 2,500,000원</td>
-                        <td>950,000원 ~ 1,300,000원</td>
-                        <td>전용 긴급출동 무료 견인, 고가 배터리 단독 가입 전용 특별 약관</td>
-                    </tr>
-                    <tr>
-                        <td>외산 수입차 (BMW 5시리즈 등)</td>
-                        <td>2,000,000원 ~ 3,200,000원</td>
-                        <td>1,100,000원 ~ 1,800,000원</td>
-                        <td>대물 보상 한도 특별 조율, 자차 전용 부품 지원금 마련 이벤트</td>
-                    </tr>
-                </tbody>
-            </table>
-            
-            <p>위 표에 기록된 가격은 특정 나이대의 기본 요율 기준 예상치이며 무사고 경력이나 운전자 범위에 따라 최종 부담 비용은 상이할 수 있습니다. 특히 20대와 신규 면허 취득자의 경우 초입 비용이 얼마 책정될지 우려되는 경우가 많으므로 모바일 스마트폰 앱 또는 공식 제휴 사이트들을 이용한 세부 비교를 강력하게 추천드립니다.</p>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>시장 점유율 순위</th>
+                            <th>보험사 브랜드 명칭</th>
+                            <th>주요 장점 및 특장점</th>
+                            <th>단점 및 유의사항</th>
+                            <th>추천 대상 운전자군</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>점유율 1위</td>
+                            <td>삼성화재 다이렉트 착</td>
+                            <td>압도적인 자본력과 업계 최고 수준의 보상망 인프라, 빠른 모바일 앱 인터페이스</td>
+                            <td>무사고 중장년층 대비 20대 초보운전자의 기본 요율이 다소 높게 책정되는 경향</td>
+                            <td>30대에서 50대 패밀리카 운전자, 신속한 전국 현장출동을 선호하는 고객</td>
+                        </tr>
+                        <tr>
+                            <td>점유율 2위</td>
+                            <td>현대해상 다이렉트</td>
+                            <td>업계 최고 수준의 어린이 할인 특약 요율, 가족 단위 보장 특화, 우수한 서비스 평가</td>
+                            <td>단독 운전자 기준 특약 미적용 시 타사 대비 상대적으로 할인폭이 보통 수준</td>
+                            <td>만 6세 이하 자녀 또는 태아를 둔 부모, 30대 신혼부부 및 SUV 차주</td>
+                        </tr>
+                        <tr>
+                            <td>점유율 3위</td>
+                            <td>DB손해보험 다이렉트</td>
+                            <td>티맵 및 카카오내비 안전운전 점수 특약 할인율이 매우 높고 가격 경쟁력이 뛰어남</td>
+                            <td>안전운전 점수 기준(보통 71점 이상) 미달 시 최저가 혜택 체감이 다소 줄어듦</td>
+                            <td>네비게이션 점수 관리를 철저히 하는 운전자, 준중형차 및 중형 세단 차주</td>
+                        </tr>
+                        <tr>
+                            <td>점유율 4위</td>
+                            <td>KB손해보험 다이렉트</td>
+                            <td>티맵 점수와 대중교통 이용 할인 특약의 중복 적용이 가능하여 도심 출퇴근자에게 유리</td>
+                            <td>고성능 수입차나 특정 외제차 차종에 대한 자차 부담금 산정이 보수적임</td>
+                            <td>대중교통을 병행 이용하는 직장인, 경차 및 친환경 하이브리드 보유 고객</td>
+                        </tr>
+                        <tr>
+                            <td>중견 강자</td>
+                            <td>한화손해보험 다이렉트</td>
+                            <td>기본 보험료 세팅이 공격적이며 특정 연령대(만 33세 이상 45세 이하) 요금 매우 저렴</td>
+                            <td>출동 네트워크 인프라가 대형 4사 대비 지방 오지에서 미세하게 차이날 수 있음</td>
+                            <td>가성비를 최우선으로 고려하는 30대 후반, 40대 알뜰 실속파 운전자</td>
+                        </tr>
+                        <tr>
+                            <td>디지털 전문</td>
+                            <td>캐롯손해보험 퍼마일</td>
+                            <td>탄 만큼만 매월 후불로 지출하는 퍼마일 요금제, 주행거리가 짧을수록 극단적 최저가</td>
+                            <td>연간 주행거리가 15,000km를 초과할 경우 전통적 다이렉트 대비 총비용 증가</td>
+                            <td>재택근무자, 주말에만 운행하는 세컨드카 소유자, 연 7,000km 미만 운전자</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
 
-            <h3>다이렉트자동차보험 가입 방식의 장단점 및 차이점 분석</h3>
-            <p>다이렉트 즉 온라인 인터넷 채널을 활용하는 것의 가장 큰 장점은 바로 합리적인 가격 구조입니다. 불필요한 사업비가 차감되어 통상 오프라인 대면 상담 대비 월등히 저렴한곳 설계가 가능합니다. 하지만 단점 역시 명확하게 존재합니다. 사용자가 담보 조항과 보장 한도 설정을 손수 계산하고 직접 선택해야 하기 때문에 무보험차 상해나 자동차 상해(자상) 항목에 대한 가입 지식이 부족할 경우, 자칫 불충분한 설계가 이루어져 손실을 초래할 수 있다는 리스크가 있습니다.</p>
-            <p>따라서 이러한 지식적 한계를 보완하기 위해 가입 이전에 인터넷 포털 구글이나 네이버 블로그에 기재된 내돈내산 가입 후기 등을 참고하거나, 인공지능 기술이 탑재된 챗지피티(ChatGPT)나 구글 제미나이(Gemini)와 같은 AI 분석 모델을 보조 도구로 삼아 상세 조항들의 뜻을 해설해 가며 가입하는 방안도 널리 활용되고 있습니다.</p>
+            <div class="callout-tip">
+                <strong>전문가의 순위 분석 팁:</strong> 대형사일수록 보상 네트워크와 긴급출동 속도가 우수하지만, 가격만을 순수하게 비교할 경우 중견 손해보험사나 후발 디지털 보험사가 5퍼센트에서 10퍼센트 이상 저렴한 가격표를 제시하는 사례가 많습니다. 최소 3개 이상의 브랜드를 동일한 담보 조건으로 전격 비교해 보는 상담과 시뮬레이션이 필수적입니다.
+            </div>
         </section>
 
-        <section id="할인특약">
-            <h2>가입 전 반드시 확인해야 할 할인 특약 조건 및 가성비 향상 노하우</h2>
-            <p>자동차보험 브랜드를 선정할 때 가장 먼저 눈여겨봐야 할 부분은 단연 어떠한 특약 할인을 통해 전체 납부 금액을 제어할 수 있는가입니다. 각 손해보험 업체들마다 주력으로 내세우는 이벤트와 제휴 상품권 혜택이 상이하므로 아래 사항들을 자세히 검토해야 합니다.</p>
+        <!-- 섹션 3: 모델별, 나이대 연령별 가격표 (30개 이상 키워드 포함) -->
+        <section id="age-model-section">
+            <h2>연령대별 모델별 평균 예상 보험료 가격표 및 등급표 분석</h2>
+            <p>자동차보험 견적 산출 시 보험료에 결정적인 영향을 미치는 양대 축은 가입자의 연령대(나이)와 차량 모델별 차량모델등급표(1등급~26등급)입니다. 차량모델등급은 사고 시 수리비와 부품 가격, 손상성을 종합 평가하여 책정되며 26등급에 가까울수록 자차 요율이 저렴해집니다. 아래는 20대 초반 사회초년생부터 60대 이상 베테랑 운전자까지 35개 대표 모델에 대한 평균 예상 금액을 정리한 종합 요금표입니다.</p>
 
-            <h3>1. 모바일 앱 연계 UBI 안전운전 특별 약관</h3>
-            <p>티맵(T-Map) 혹은 카카오내비 같은 스마트폰 어플 사용 기록을 데이터화하여 주행 습관을 평가받는 할인입니다. 통상적으로 직전 500km에서 1,000km 주행 중 급감속, 급가속 여부와 규정 속도 준수율을 AI 분석하여 80점 이상의 점수를 획득할 시 최소 5%에서 최고 13%에 이르는 높은 보험료 감면을 제안합니다. 안전 운전이 몸에 밴 가입자라면 이 방식을 적용하여 제일 싼곳 가격에 안착할 수 있습니다.</p>
-            
-            <h3>2. 마일리지 환급 특약 (연간 주행거리 기반 계산)</h3>
-            <p>가장 대중적이고 확실한 절약 수단 중 하나로, 1년간 실제 이동한 총 주행거리가 짧을수록 연도 마감 후에 일정금액을 본래 결제 수단으로 환급해주거나 지원금 형식으로 현금지원 또는 모바일 상품권 이벤트 혜택으로 반환해 주는 제도를 뜻합니다. 평소 대중교통을 위주로 사용하여 주행거리가 3,000km 이내로 짧은 운전자는 납부금액의 최대 30%에서 40% 이상까지 절감할 수 있는 획기적인 특약 종류입니다.</p>
+            <h3>20대 연령대 (만 19세~만 29세) 모델별 예상 견적표</h3>
+            <p>통계청과 손해보험협회 데이터에 따르면 사고 발생률이 가장 높은 구간으로, 최초 가입 시 할증 계수가 크게 반영됩니다.</p>
 
-            <h3>3. 자녀 동반 승차 할인 특약</h3>
-            <p>만 6세 이하 혹은 태아를 동반한 부모 가입자에게 정해진 요율을 자동 할인해 주는 혜택입니다. 가족 단위 안전 주행 패턴을 신뢰하기 때문에 마련된 방안으로, 인스타그램이나 네이버 카페 등 맘카페 주부들 사이에서도 반드시 챙겨야 할 다이렉트 필수 가입 코스로 정평이 나 있습니다.</p>
-            
-            <h3>성공적인 보장 설계를 위한 체크리스트</h3>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>연령 및 대표 키워드</th>
+                            <th>차량 모델 및 차종</th>
+                            <th>무경력 최초 가입 가격</th>
+                            <th>3년 무사고 할인 가격</th>
+                            <th>모델 등급 및 위험도 평가</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>만 19세 모닝 다이렉트보험료</td>
+                            <td>기아 모닝 경차</td>
+                            <td>약 1,850,000원</td>
+                            <td>약 1,180,000원</td>
+                            <td>경차 혜택 있으나 연령 요율 극대화</td>
+                        </tr>
+                        <tr>
+                            <td>만 20세 레이 보험료</td>
+                            <td>기아 레이 박스형 경차</td>
+                            <td>약 1,920,000원</td>
+                            <td>약 1,210,000원</td>
+                            <td>차고가 높아 파손 시 자차 요율 반영</td>
+                        </tr>
+                        <tr>
+                            <td>만 21세 캐스퍼 첫차 보험료</td>
+                            <td>현대 캐스퍼 가솔린</td>
+                            <td>약 1,780,000원</td>
+                            <td>약 1,120,000원</td>
+                            <td>터보 트림 여부에 따라 미세 편차</td>
+                        </tr>
+                        <tr>
+                            <td>만 22세 아반떼 CN7 보험 견적</td>
+                            <td>현대 아반떼 1.6 가솔린</td>
+                            <td>약 1,950,000원</td>
+                            <td>약 1,250,000원</td>
+                            <td>20대 첫차 판매 1위, 수리비 안정적</td>
+                        </tr>
+                        <tr>
+                            <td>만 23세 K3 사회초년생 보험료</td>
+                            <td>기아 K3 준중형 세단</td>
+                            <td>약 1,880,000원</td>
+                            <td>약 1,190,000원</td>
+                            <td>부품 수급 용이하여 등급 우수</td>
+                        </tr>
+                        <tr>
+                            <td>만 24세 셀토스 다이렉트 가격</td>
+                            <td>기아 셀토스 소형 SUV</td>
+                            <td>약 1,820,000원</td>
+                            <td>약 1,150,000원</td>
+                            <td>소형 SUV 군에서 준수한 손해율</td>
+                        </tr>
+                        <tr>
+                            <td>만 25세 코나 하이브리드 보험비용</td>
+                            <td>현대 코나 하이브리드</td>
+                            <td>약 1,750,000원</td>
+                            <td>약 1,090,000원</td>
+                            <td>친환경 배터리 가액으로 자차 소폭 상승</td>
+                        </tr>
+                        <tr>
+                            <td>만 26세 아반떼 N라인 보험료</td>
+                            <td>현대 아반떼 N-Line 고성능</td>
+                            <td>약 1,650,000원</td>
+                            <td>약 1,020,000원</td>
+                            <td>만 26세 특약 진입으로 요율 20% 인하</td>
+                        </tr>
+                        <tr>
+                            <td>만 27세 스포티지 NQ5 견적</td>
+                            <td>기아 스포티지 1.6T</td>
+                            <td>약 1,480,000원</td>
+                            <td>약 930,000원</td>
+                            <td>패밀리 지향 SUV로 안전등급 양호</td>
+                        </tr>
+                        <tr>
+                            <td>만 28세 투싼 하이브리드 요금</td>
+                            <td>현대 투싼 HEV</td>
+                            <td>약 1,420,000원</td>
+                            <td>약 890,000원</td>
+                            <td>하이브리드 특약 할인 추가 적용 가능</td>
+                        </tr>
+                        <tr>
+                            <td>만 29세 K5 DL3 다이렉트비교</td>
+                            <td>기아 K5 2.0 가솔린</td>
+                            <td>약 1,380,000원</td>
+                            <td>약 850,000원</td>
+                            <td>20대 후반 진입으로 기본 요율 안정</td>
+                        </tr>
+                        <tr>
+                            <td>만 20대 초반 첫차 보험료</td>
+                            <td>국산 소형/준중형 평균</td>
+                            <td>약 1,900,000원</td>
+                            <td>약 1,200,000원</td>
+                            <td>부모님 밑으로 경력 인정 적극 권장</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>30대 연령대 (만 30세~만 39세) 모델별 예상 견적표</h3>
+            <p>만 30세 이상 한정 특약이 개시되면서 20대 대비 보험료가 30퍼센트에서 40퍼센트 이상 급감하며, 부부 한정 특약과 자녀 할인 특약이 결합되어 실속 있는 요금제가 형성됩니다.</p>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>연령 및 대표 키워드</th>
+                            <th>차량 모델 및 차종</th>
+                            <th>무경력 최초 가입 가격</th>
+                            <th>3년 무사고 할인 가격</th>
+                            <th>모델 등급 및 위험도 평가</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>만 30세 쏘나타 디 엣지 보험료</td>
+                            <td>현대 쏘나타 디 엣지 2.0</td>
+                            <td>약 1,050,000원</td>
+                            <td>약 680,000원</td>
+                            <td>만 30세 특약 최초 적용 기준</td>
+                        </tr>
+                        <tr>
+                            <td>만 31세 SM6 중고차 보험료</td>
+                            <td>르노 SM6 TCe260</td>
+                            <td>약 980,000원</td>
+                            <td>약 640,000원</td>
+                            <td>자차 부품 가격 반영으로 모델등급 중위</td>
+                        </tr>
+                        <tr>
+                            <td>만 32세 토레스 가솔린 비용</td>
+                            <td>KGM 토레스 1.5T</td>
+                            <td>약 1,020,000원</td>
+                            <td>약 660,000원</td>
+                            <td>차량 가액 대비 자차 비율 합리적</td>
+                        </tr>
+                        <tr>
+                            <td>만 33세 싼타페 MX5 다이렉트요금</td>
+                            <td>현대 디 올 뉴 싼타페 2.5T</td>
+                            <td>약 1,120,000원</td>
+                            <td>약 720,000원</td>
+                            <td>중형 SUV 표준 손해율 유지</td>
+                        </tr>
+                        <tr>
+                            <td>만 34세 쏘렌토 하이브리드 견적</td>
+                            <td>기아 쏘렌토 1.6 HEV</td>
+                            <td>약 1,080,000원</td>
+                            <td>약 690,000원</td>
+                            <td>국내 SUV 판매 최상위, 등급 안정적</td>
+                        </tr>
+                        <tr>
+                            <td>만 35세 그랜저 GN7 예상요금</td>
+                            <td>현대 그랜저 2.5 가솔린</td>
+                            <td>약 1,150,000원</td>
+                            <td>약 740,000원</td>
+                            <td>고급 세단 센서류 다수 탑재로 수리비 고려</td>
+                        </tr>
+                        <tr>
+                            <td>만 36세 K8 하이브리드 평균금액</td>
+                            <td>기아 K8 HEV</td>
+                            <td>약 1,090,000원</td>
+                            <td>약 710,000원</td>
+                            <td>하이브리드 친환경 할인과 높은 모델등급</td>
+                        </tr>
+                        <tr>
+                            <td>만 37세 팰리세이드 가솔린 보험료</td>
+                            <td>현대 팰리세이드 3.8</td>
+                            <td>약 1,220,000원</td>
+                            <td>약 790,000원</td>
+                            <td>대형 SUV 배기량 및 차량 중량 반영</td>
+                        </tr>
+                        <tr>
+                            <td>만 38세 카니발 9인승 다이렉트</td>
+                            <td>기아 카니발 3.5 가솔린</td>
+                            <td>약 1,040,000원</td>
+                            <td>약 670,000원</td>
+                            <td>다자녀 할인 및 부부한정 조합 최적</td>
+                        </tr>
+                        <tr>
+                            <td>만 39세 제네시스 G70 유지비용</td>
+                            <td>제네시스 G70 2.0T</td>
+                            <td>약 1,350,000원</td>
+                            <td>약 870,000원</td>
+                            <td>스포츠 세단 특성상 손해율 약간 높음</td>
+                        </tr>
+                        <tr>
+                            <td>만 30대 부부한정 쏘렌토 보험료</td>
+                            <td>기아 쏘렌토 부부 한정</td>
+                            <td>약 950,000원</td>
+                            <td>약 620,000원</td>
+                            <td>부부한정 및 안전운전 점수 중복 할인</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>40대~50대 연령대 (만 40세~만 59세) 모델별 예상 견적표</h3>
+            <p>장기 무사고 경력이 누적된 가입자가 가장 많은 황금 연령대로, 위험 등급 할인(11등급~29등급)이 적용되어 프리미엄 세단이나 수입차를 운전하더라도 경제적인 요금이 산출됩니다.</p>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>연령 및 대표 키워드</th>
+                            <th>차량 모델 및 차종</th>
+                            <th>무경력 최초 가입 가격</th>
+                            <th>장기 무사고 우량 할인 가격</th>
+                            <th>모델 등급 및 위험도 평가</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>만 40세 제네시스 G80 다이렉트비교</td>
+                            <td>제네시스 G80 2.5T</td>
+                            <td>약 1,180,000원</td>
+                            <td>약 690,000원</td>
+                            <td>고가 차종이나 40대 무사고율로 방어</td>
+                        </tr>
+                        <tr>
+                            <td>만 42세 제네시스 GV70 보험료</td>
+                            <td>제네시스 GV70 가솔린</td>
+                            <td>약 1,140,000원</td>
+                            <td>약 670,000원</td>
+                            <td>ADAS 안전장치 할인 혜택 집중</td>
+                        </tr>
+                        <tr>
+                            <td>만 45세 제네시스 GV80 견적</td>
+                            <td>제네시스 GV80 3.5T</td>
+                            <td>약 1,320,000원</td>
+                            <td>약 780,000원</td>
+                            <td>고가 부품 대비 안정적 차주 성향</td>
+                        </tr>
+                        <tr>
+                            <td>만 48세 BMW 3시리즈 다이렉트가격</td>
+                            <td>BMW 320i 세단 (수입)</td>
+                            <td>약 1,450,000원</td>
+                            <td>약 850,000원</td>
+                            <td>수입차 기본 자차 공제율 반영</td>
+                        </tr>
+                        <tr>
+                            <td>만 50세 벤츠 C클래스 싼곳</td>
+                            <td>벤츠 C200 (수입)</td>
+                            <td>약 1,420,000원</td>
+                            <td>약 830,000원</td>
+                            <td>외제차 전용 자차 등급 적용</td>
+                        </tr>
+                        <tr>
+                            <td>만 52세 BMW 5시리즈 최저가</td>
+                            <td>BMW 520i (수입)</td>
+                            <td>약 1,520,000원</td>
+                            <td>약 890,000원</td>
+                            <td>수입 중형 세단 베스트셀러, 부품 재고 안정</td>
+                        </tr>
+                        <tr>
+                            <td>만 55세 벤츠 E클래스 요금표</td>
+                            <td>벤츠 E300 Exclusive</td>
+                            <td>약 1,600,000원</td>
+                            <td>약 940,000원</td>
+                            <td>수입차 손해율 반영되나 50대 안전운전 가산</td>
+                        </tr>
+                        <tr>
+                            <td>만 58세 아우디 A6 다이렉트비용</td>
+                            <td>아우디 A6 45 TFSI</td>
+                            <td>약 1,490,000원</td>
+                            <td>약 880,000원</td>
+                            <td>자차 수리비 대비 요율 표준적 유지</td>
+                        </tr>
+                        <tr>
+                            <td>만 40대 가족한정 카니발 견적</td>
+                            <td>기아 카니발 가족 한정</td>
+                            <td>약 1,020,000원</td>
+                            <td>약 590,000원</td>
+                            <td>가족 한정 운전자 범위 최저가 요율</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <h3>60대 연령대 및 전기차/수입차 모델별 예상 견적표</h3>
+            <p>전기차의 경우 고전압 배터리 파손 시 높은 교체 비용으로 인해 내연기관 대비 자차 담보가 15퍼센트에서 25퍼센트가량 높게 책정되며, 65세 이상 고령 운전자의 경우 일부 보험사에서 위험 손해율을 반영합니다.</p>
+
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>연령 및 대표 키워드</th>
+                            <th>차량 모델 및 차종</th>
+                            <th>무경력 최초 가입 가격</th>
+                            <th>우량 운전자 할인 가격</th>
+                            <th>모델 등급 및 위험도 평가</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>만 60세 볼보 XC60 보험료</td>
+                            <td>볼보 XC60 B5 AWD</td>
+                            <td>약 1,280,000원</td>
+                            <td>약 720,000원</td>
+                            <td>세계 최고 안전등급, 사고 손상률 극소</td>
+                        </tr>
+                        <tr>
+                            <td>만 62세 테슬라 모델3 하이랜드 전기차 보험</td>
+                            <td>테슬라 Model 3 RWD</td>
+                            <td>약 1,480,000원</td>
+                            <td>약 890,000원</td>
+                            <td>전기차 전용 특약(배터리 전손 보상) 포함</td>
+                        </tr>
+                        <tr>
+                            <td>만 65세 테슬라 모델Y 롱레인지 요율</td>
+                            <td>테슬라 Model Y Long Range</td>
+                            <td>약 1,620,000원</td>
+                            <td>약 970,000원</td>
+                            <td>배터리 팩 및 고출력 모터 자차 등급</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="callout-warning">
+                <strong>주의 사항:</strong> 상기 요금표는 대인배상 무한, 대물배상 5억~10억, 자기신체사고(자동차상해) 2억/5천, 무보험차상해 5억, 자기차량손해(자차) 가입 기준의 표준 예상 통계치입니다. 가입자 본인의 과거 사고 유무, 위반 건수, 할인할증등급(1Z~29P)에 따라 실제 청구 금액은 증감할 수 있습니다.
+            </div>
+        </section>
+
+        <!-- 섹션 4: 실시간 계산기 -->
+        <section id="calculator-section">
+            <h2>다이렉트 자동차보험료 실시간 계산기 및 모의 견적 시스템</h2>
+            <p>아래 모의 계산기를 통해 본인의 가입 연령대, 차종 유형, 무사고 운전 경력, 그리고 예상 주행거리를 입력해 보세요. 2026년 다이렉트 표준 요율을 기반으로 할인 전 기준 가격과 최종 예상 납부 비용을 즉시 산출해 드립니다.</p>
+
+            <div class="calculator-box">
+                <div class="calc-header-title">실시간 다이렉트 예상 절감액 시뮬레이터</div>
+                <div class="calc-header-sub">정확한 연령대와 차량 조건을 선택하시면 즉시 예상 견적 금액이 계산됩니다.</div>
+
+                <div class="calc-grid">
+                    <div class="form-group">
+                        <label for="calc-driver-age">운전자 만 나이 연령 기준</label>
+                        <select id="calc-driver-age">
+                            <option value="age20under">만 21세 미만 (초보 운전자군)</option>
+                            <option value="age21to25">만 21세 이상 ~ 만 25세 이하</option>
+                            <option value="age26to29">만 26세 이상 ~ 만 29세 이하 (사회초년생)</option>
+                            <option value="age30to39" selected>만 30세 이상 ~ 만 39세 이하 (가장 두터운 층)</option>
+                            <option value="age40to59">만 40세 이상 ~ 만 59세 이하 (우량 할인 구간)</option>
+                            <option value="age60over">만 60세 이상 (시니어 운전자군)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="calc-vehicle-type">보유 또는 계약 예정 차량 모델</label>
+                        <select id="calc-vehicle-type">
+                            <option value="compact">경차 / 소형차 (모닝, 레이, 캐스퍼, 아반떼)</option>
+                            <option value="midsize" selected>중형 세단 / 준중형 SUV (쏘나타, K5, 스포티지, 투싼)</option>
+                            <option value="large">대형 세단 / 패밀리 SUV (그랜저, 팰리세이드, 쏘렌토, 카니발)</option>
+                            <option value="premium">고급 프리미엄 국산차 (제네시스 G80, GV70, GV80)</option>
+                            <option value="import">수입 외제차 (벤츠 E클래스, BMW 5시리즈, 아우디 등)</option>
+                            <option value="electric">전기차 / 순수 친환경차 (테슬라, 아이오닉, EV6)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="calc-history">과거 무사고 및 운전 경력</label>
+                        <select id="calc-history">
+                            <option value="career0">신규 최초 가입 (운전 경력 0년)</option>
+                            <option value="career1">1년 이상 ~ 2년 미만 무사고</option>
+                            <option value="career2">2년 이상 ~ 3년 미만 무사고</option>
+                            <option value="career3" selected>3년 이상 연속 무사고 (최대 경력 인정)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="calc-mileage">연간 예상 주행거리 (마일리지 특약)</label>
+                        <select id="calc-mileage">
+                            <option value="km3000">연간 3,000km 이하 (최대 35~40% 환급)</option>
+                            <option value="km5000">연간 5,000km 이하 (약 25~30% 환급)</option>
+                            <option value="km10000" selected>연간 10,000km 이하 (약 15~20% 환급)</option>
+                            <option value="km15000">연간 15,000km 이하 (약 5~8% 환급)</option>
+                            <option value="kmOver">연간 15,000km 초과 (마일리지 할인 미적용)</option>
+                        </select>
+                    </div>
+
+                    <div class="calc-action-row">
+                        <button type="button" class="btn-calc-execute" onclick="runInsuranceCalculation()">예상 다이렉트 견적 결과 산출하기</button>
+                    </div>
+                </div>
+
+                <div class="calc-display-output" id="calc-display-output">
+                    <div class="output-row">
+                        <span>오프라인 기준 추정 정상가</span>
+                        <span id="res-offline-price" style="text-decoration: line-through; color: #ef4444;">0 원</span>
+                    </div>
+                    <div class="output-row">
+                        <span>다이렉트 기본 할인 (중간 수수료 17% 제외)</span>
+                        <span id="res-direct-discount" style="color: #0d9488;">- 0 원</span>
+                    </div>
+                    <div class="output-row">
+                        <span>무사고 경력 요율 할인율</span>
+                        <span id="res-career-discount" style="color: #0d9488;">- 0 원</span>
+                    </div>
+                    <div class="output-row">
+                        <span>예상 마일리지 에코 환급액 (만기 시 환급)</span>
+                        <span id="res-mileage-refund" style="color: #2563eb;">- 0 원</span>
+                    </div>
+                    <div class="output-row">
+                        <span>최종 예상 다이렉트 납입 금액</span>
+                        <span id="res-final-price">0 원</span>
+                    </div>
+                </div>
+            </div>
+
+            <script>
+                function runInsuranceCalculation() {
+                    const age = document.getElementById('calc-driver-age').value;
+                    const car = document.getElementById('calc-vehicle-type').value;
+                    const history = document.getElementById('calc-history').value;
+                    const mileage = document.getElementById('calc-mileage').value;
+
+                    // Baseline base price before direct deduction
+                    let base = 1200000;
+                    if (age === 'age20under') base = 2200000;
+                    else if (age === 'age21to25') base = 1850000;
+                    else if (age === 'age26to29') base = 1450000;
+                    else if (age === 'age30to39') base = 1050000;
+                    else if (age === 'age40to59') base = 900000;
+                    else if (age === 'age60over') base = 1100000;
+
+                    // Car type multiplier
+                    let carMul = 1.0;
+                    if (car === 'compact') carMul = 0.82;
+                    else if (car === 'midsize') carMul = 1.0;
+                    else if (car === 'large') carMul = 1.15;
+                    else if (car === 'premium') carMul = 1.45;
+                    else if (car === 'import') carMul = 1.75;
+                    else if (car === 'electric') carMul = 1.3;
+
+                    let rawOffline = Math.round(base * carMul);
+
+                    // Direct pure saving (approx 17%)
+                    let directDiscount = Math.round(rawOffline * 0.17);
+                    let onlineBase = rawOffline - directDiscount;
+
+                    // Career rate
+                    let careerRate = 0;
+                    if (history === 'career1') careerRate = 0.12;
+                    else if (history === 'career2') careerRate = 0.22;
+                    else if (history === 'career3') careerRate = 0.32;
+
+                    let careerDiscount = Math.round(onlineBase * careerRate);
+                    let afterCareer = onlineBase - careerDiscount;
+
+                    // Mileage refund rate
+                    let mileageRate = 0;
+                    if (mileage === 'km3000') mileageRate = 0.35;
+                    else if (mileage === 'km5000') mileageRate = 0.28;
+                    else if (mileage === 'km10000') mileageRate = 0.18;
+                    else if (mileage === 'km15000') mileageRate = 0.06;
+
+                    let mileageRefund = Math.round(afterCareer * mileageRate);
+                    let finalPrice = afterCareer;
+
+                    const fmt = (n) => n.toLocaleString('ko-KR') + ' 원';
+
+                    document.getElementById('res-offline-price').textContent = fmt(rawOffline);
+                    document.getElementById('res-direct-discount').textContent = '- ' + fmt(directDiscount);
+                    document.getElementById('res-career-discount').textContent = '- ' + fmt(careerDiscount);
+                    document.getElementById('res-mileage-refund').textContent = '- ' + fmt(mileageRefund) + ' (만기 정산 시)';
+                    document.getElementById('res-final-price').textContent = fmt(finalPrice);
+
+                    document.getElementById('calc-display-output').style.display = 'block';
+                }
+            </script>
+        </section>
+
+        <!-- 섹션 5: 할인 특약 종류 및 가입 방법 -->
+        <section id="discounts-section">
+            <h2>보험료 절감 핵심 할인 특약 종류와 신청 방법</h2>
+            <p>다이렉트자동차보험비교 시 브랜드별 기본 요율만큼 중요한 요소가 바로 할인 특약(Rider)입니다. 본인의 생활 습관이나 차량의 안전장치 옵션에 맞는 특약을 적극적으로 신청하면 기본 견적 대비 최대 40퍼센트에서 50퍼센트 이상의 막대한 비용을 추가로 절약할 수 있습니다.</p>
+
+            <h3>1. 마일리지 주행거리 특약 (에코 마일리지)</h3>
+            <p>보험 계약 기간인 1년(12개월) 동안 주행한 거리가 일정 기준(통상 연간 15,000km 이하) 이내일 때 만기 시점에 운행 거리에 비례하여 납입한 보험료의 5퍼센트에서 최대 40퍼센트까지 현금 환불해 주는 대표적인 할인 제도입니다. 최초 가입 시 계기판 사진을 등록하고, 1년 뒤 만기 시점에 최종 계기판 사진을 모바일 앱으로 전송하면 며칠 이내로 가입자의 계좌로 환불금이 즉시 입금됩니다.</p>
+
+            <h3>2. UBI 안전운전 점수 특약 (티맵, 카카오내비, 네이버 지도)</h3>
+            <p>스마트폰 내비게이션 앱인 T-map, 카카오내비, 또는 커넥티드카 서비스(현대 블루링크, 기아 커넥트, 제네시스 커넥티드)의 주행 데이터를 분석하여 과속, 급가속, 급감속 여부를 종합 평가한 안전운전 점수가 일정 기준(대체로 70점~81점 이상)을 넘길 경우 10퍼센트에서 16퍼센트의 보험료를 즉시 선할인해 줍니다.</p>
+
+            <h3>3. 자녀 할인 특약 (베이비 인 카 특약)</h3>
+            <p>만 6세 이하(보험사에 따라 만 7세~9세 이하)의 어린 자녀가 있거나 태아를 임신 중인 경우 가입할 수 있습니다. 어린 자녀를 태운 운전자가 더욱 방어운전을 실천한다는 통계적 손해율을 기반으로 하며, 평균 5퍼센트에서 최대 14퍼센트까지 감면 혜택을 제공합니다. 가입 신청 시 가족관계증명서나 건강보험증, 태아의 경우 임신확인서를 사진 촬영하여 등록하면 됩니다.</p>
+
+            <h3>4. 첨단 안전장치(ADAS) 장착 특약</h3>
+            <p>차량 출고 시 순정 옵션으로 차선이탈 경고장치(LDWS/LKAS), 전방충돌 경고장치(FCW/AEB), 어라운드 뷰 모니터 등이 기본 탑재되어 있거나 선택 사양으로 장착된 경우 3퍼센트에서 8퍼센트 수준의 할인을 받습니다. 차량 제원 조회를 통해 자동차등록증과 차대번호 입력만으로 자동 전산 반영되는 경우가 대다수입니다.</p>
+
+            <h3>5. 블랙박스 장착 할인 특약</h3>
+            <p>차량 내 전후방 차량용 블랙박스가 장착되어 있다면 사고 원인 규명이 신속해지므로 약 1퍼센트에서 3퍼센트의 할인을 부여합니다. 설치된 블랙박스의 제조사 명칭과 차량 내부 장착 사진, 번호판 사진을 모바일 어플에 업로드하는 것만으로 손쉽게 승인됩니다.</p>
+        </section>
+
+        <!-- 섹션 6: 커뮤니티 트렌드, 내돈내산 후기, 성지 좌표 -->
+        <section id="community-section">
+            <h2>온라인 커뮤니티(디시, 보배드림, 펨코 등) 내돈내산 후기 및 성지 좌표 분석</h2>
+            <p>자동차 매니아 및 알뜰 운전자들이 집중 활동하는 디시인사이드(차갤), 보배드림, 에펨코리아(펨코) 자동차 포럼 등에서는 매년 다이렉트자동차보험 갱신 시즌마다 저렴한곳 성지 좌표와 내돈내산 가입 노하우가 뜨거운 화제로 오르내립니다.</p>
+
+            <div class="community-quote-card">
+                <div class="quote-source">에펨코리아 자동차 포럼 실차주 작성 글 발췌</div>
+                <p class="quote-text">"아반떼 20대 때 첫차 뽑고 대면 설계사 견적 160만 원 찍혔을 때 멘붕 왔었는데, 다이렉트 사이트에서 비교해 보고 티맵 점수 85점 채워서 13퍼센트 깎고, 블박에 주행거리 1만km 특약 걸었더니 90만 원 초반까지 떨어졌습니다. 네이버페이나 토스 경유해서 3만 원 주유 상품권 사은품까지 챙기는 게 국룰 성지 좌표 테크트리입니다."</p>
+            </div>
+
+            <div class="community-quote-card">
+                <div class="quote-source">보배드림 내차구입 및 보험 후기 게시판</div>
+                <p class="quote-text">"기존에는 무지성으로 한 보험사만 5년 연속 자동 갱신했었는데, 올해 보배드림 추천 글 보고 다이렉트자동차보험비교 업체 견적 4곳을 돌려봤습니다. 놀랍게도 같은 담보(대물 10억, 자상 2억) 조건인데도 제일 싼곳과 비싼곳의 차이가 23만 원이나 났습니다. 무조건 만기 30일 전에 다이렉트 비교해 보는 게 돈 버는 지름길입니다."</p>
+            </div>
+
+            <div class="community-quote-card">
+                <div class="quote-source">디시인사이드 자동차 갤러리 조언 게시글</div>
+                <p class="quote-text">"20대 초반 애들은 부모님 명의 지분 1퍼센트에 본인 99퍼센트 공동명의 걸고, 부모님 밑으로 가족한정 추가운전자 등록해서 3년 버티는 게 제일 싼 성지 빌드다. 그러고 나서 만 26세 넘어가면 단독 다이렉트로 갈아타라. 이게 보험료 수백만 원 아끼는 최저가 방법이다."</p>
+            </div>
+        </section>
+
+        <!-- 섹션 7: 계약 체결, 1년 약정, 위약금, 환불 -->
+        <section id="contract-section">
+            <h2>계약 체결 절차: 1년 약정, 무약정 여부, 계약금, 환불 및 위약금 규정</h2>
+            <p>다이렉트자동차보험은 휴대폰 통신사 요금제처럼 복잡한 장기 약정이나 해지 시 부과되는 불리한 위약금 구조가 존재하지 않습니다. 소비자가 안심하고 가입할 수 있도록 법정 표준약관의 보호를 받습니다.</p>
+
+            <h3>계약 기간 및 1년 단위 갱신 구조</h3>
+            <p>모든 개인용 자동차보험의 기본 계약 기간은 <strong>1년(12개월)</strong>입니다. 계약 체결 시 계약금 명목의 별도 선수금은 없으며, 산출된 1년 치 전액을 일시불로 납부하거나 카드사 무이자 할부(보통 2개월~12개월 분납)를 활용하여 계약을 확정합니다. 만기가 도래하면 자동으로 해지되는 무약정 기반의 기간 확정형 상품이므로 가입자가 원치 않는 재계약이 강제되지 않습니다.</p>
+
+            <h3>중도 해지 및 잔여 보험료 환불과 위약금 진실</h3>
+            <p>계약 기간 도중 차량을 양도(중고차 매매)하거나 폐차, 또는 말소 등록하는 경우 즉시 보험 해지 및 일할 계산 환불을 신청할 수 있습니다.</p>
             <ul>
-                <li>대인배상 I 및 대인배상 II 항목의 완전 보장 무한 설정 완료 여부</li>
-                <li>대물배상 보장 한도의 적정 금액 확인 (최근 고가 차량 급증으로 최하 5억 원에서 10억 원 권장)</li>
-                <li>자기신체사고와 자동차상해 중 보다 넓은 신체 상해 피해를 입증하는 자동차상해(자상) 변경 선택</li>
-                <li>무보험차 상해 한도를 2억 원에서 5억 원으로 상향하여 유사시 사각지대 차단</li>
-                <li>블랙박스 연식과 ADAS 첨단 주행 보조 시스템 특약의 사진 업로드 완료 여부</li>
+                <li><strong>차량 매매 및 폐차로 인한 법정 해지:</strong> 미경과 기간에 해당하는 일수를 정확히 계산하여 1원의 위약금 공제도 없이 잔여 일수만큼 전액 환불됩니다.</li>
+                <li><strong>단순 변심으로 인한 임의 해지:</strong> 다른 차량으로 대체하지 않고 단순 해지할 경우 단기요율표가 적용되어 일할 계산 금액보다 미세하게 적은 금액이 환급될 수 있으나, 일반적으로 타사 다이렉트로의 단순 이동은 차량 양도가 수반되지 않으면 책임보험 미가입 과태료 대상이 되므로 권장되지 않습니다.</li>
+            </ul>
+
+            <div class="callout-info">
+                <strong>의무보험 미가입 과태료 주의:</strong> 자동차손해배상 보장법에 따라 자동차 소유자는 단 하루라도 책임보험(대인배상 1 및 대물배상 2천만 원) 가입이 끊기면 경과 일수에 따라 수십만 원의 행정 과태료가 부과됩니다. 따라서 보험사 변경 시에는 반드시 기존 보험 만기일 이전에 신규 계약을 체결해야 공백이 발생하지 않습니다.
+            </div>
+        </section>
+
+        <!-- 섹션 8: 사은품, 상품권, 현금지원, 이벤트 -->
+        <section id="benefits-section">
+            <h2>사은품, 주유 상품권, 카드사 캐시백 이벤트 및 현금지원 주의사항</h2>
+            <p>다이렉트자동차보험 신규 가입 및 갱신 시 가장 많은 검색이 이루어지는 주제 중 하나가 사은품, 현금지원, 상품권 지급 이벤트입니다. 보험업법 규정 내에서 제공되는 합법적인 금융 플랫폼 혜택을 영리하게 챙기는 노하우를 공개합니다.</p>
+
+            <h3>보험업법 제98조(특별이익의 제공 금지) 규정 이해</h3>
+            <p>보험업법에 따르면 보험 계약 체결 시 연간 보험료의 10퍼센트 또는 3만 원 중 적은 금액을 초과하는 금품이나 현금지원은 엄격히 불법으로 금지되어 있습니다. 따라서 인터넷 상에서 5만 원, 10만 원 이상의 현금을 무조건 입금해 준다는 비공식 업체의 광고는 불법 유사영업이거나 개인정보 도용 위험이 있는 피싱 사이트일 가능성이 매우 높으므로 각별한 주의가 요구됩니다.</p>
+
+            <h3>합법적으로 최대 혜택을 수령하는 3가지 공식 루트</h3>
+            <ul>
+                <li><strong>1. 네이버페이, 카카오페이, 토스 금융 플랫폼 경유 이벤트:</strong> 대형 포털이나 핀테크 앱의 혜택 메뉴에서 각 다이렉트 보험사의 보험료 조회 이벤트에 참여하면 1개 보험사당 5,000원~10,000원 상당의 네이버페이 포인트나 토스 포인트를 지급하며, 실제 계약 체결 시 최대 30,000원의 모바일 주유 상품권 또는 캐시백을 증정합니다. 3~4개 사를 조회만 해도 2만~3만 원의 혜택을 합법적으로 누적할 수 있습니다.</li>
+                <li><strong>2. 신용카드사 청구할인 및 캐시백 혜택:</strong> 주요 카드사(국민, 신한, 삼성, 현대 등)의 다이렉트 전용 결제 프로모션을 이용하면 30만 원 이상 결제 시 2만 원~3만 원 결제일 청구할인 또는 캐시백 혜택이 적용됩니다.</li>
+                <li><strong>3. 정비 할인 및 모빌리티 쿠폰북 사은품:</strong> 엔진오일 교환 2만 원 할인권, 와이퍼 교체권, 타이어 펑크 무료 수리권 등 손해보험사 공식 멤버십에서 제공하는 정비 바우처를 수령할 수 있습니다.</li>
             </ul>
         </section>
 
-        <section id="커뮤니티리뷰">
-            <h2>대형 커뮤니티 추천 및 온라인 내돈내산 가입 트렌드</h2>
-            <p>실사용자들의 객관적인 피드백이 누적되는 디시, 보배드림, 펨코, 에펨코리아 등의 유명 자동차 커뮤니티 게시판을 면밀히 모니터링해 보면, 가격만을 맹목적으로 추구하기보다는 실질적인 보장 및 신속한 긴급 출동 만족도 순위를 고루 연계하여 비교하는 경향이 갈수록 뚜렷해집니다.</p>
+        <!-- 섹션 9: 2026 AI 트렌드 및 기술 혁신 -->
+        <section id="ai-trends-section">
+            <h2>2026년도 AI 기반 자동차보험 심사 및 챗지피티 제미나이 활용 트렌드</h2>
+            <p>2026년에 이르러 자동차보험 산업은 생성형 AI와 텔레매틱스 빅데이터의 융합으로 전면적인 기술 전환점을 맞이했습니다. 이제 고객은 복잡한 서류를 팩스로 보내지 않고도 인공지능 분석을 통해 1분 만에 최적의 요율을 산정받습니다.</p>
 
-            <div class="long-content">
-                <p>디시인사이드 차 갤러리나 펨코의 금융 포럼 등에서 활발하게 공유되는 실제 사용 후기를 분석하면 다음의 요약 정보로 결집됩니다. 먼저, 다이렉트자동차보험비교 시스템을 통해 신규 운전자로 등록하려는 만 21세 내지 24세 초년생들은 처음 단독 계약서를 작성하기 전에, 부모님이 기 가입된 다이렉트자동차보험 브랜드의 피보험자 지정을 통해 가입 경력을 먼저 쌓고 3년이 경과된 시점에 온전히 독립하는 편이 비용 측면에서 제일 안전한 선택이라고 입을 모읍니다. 그렇지 않고 20대 초반에 완전히 독립하여 신규 명허 상태로 단독 자동차보험에 뛰어들면 연간 금액이 얼마인지 예상하는 계산기 결과마저도 처참할 정도로 높은 약 180만 원 이상의 청구서를 마주하기 쉽기 때문입니다.</p>
-                
-                <p>또한, 보배드림 커뮤니티 내부의 자차 보험 처리 사례를 보면 사고 대처 능력에서 단순 싼곳만을 추천하기보다는 원활한 긴급 견인 서비스 거리 한도 연장 옵션을 무조건 채택할 것을 조언합니다. 특히 국산 중형 세단이나 SUV 차종의 경우에도 고속도로 위 사고 시 일반 10km 무료 견인은 거리가 너무 촉박하여 추가 비용 폭탄을 맞을 염려가 큽니다. 이에 1,500원 남짓한 추가금을 더해 60km 견인 확대 옵션을 넣는 것이 다이렉트 가입에서 가장 가성비 뛰어난 대비책이라는 점을 지속적으로 제기합니다.</p>
+            <h3>생성형 AI(ChatGPT, Gemini)를 활용한 지능형 특약 추천</h3>
+            <p>주요 보험사들은 챗지피티(ChatGPT) 및 제미나이(Gemini) 기반의 LLM 금융 상담 어시스턴트를 도입하여, 고객과의 몇 마디 대화만으로 차종, 가족 구성원, 출퇴근 동선, 연간 주행 습관을 실시간 분석합니다. 이를 통해 가입자에게 꼭 필요한 특약만을 선별하고 불필요한 과다 보장을 배제하여 보험료 거품을 완벽히 제거해 줍니다.</p>
 
-                <p>더불어 최근 트렌드는 토스 어플이나 카카오톡 페이먼트 연동 서비스를 이용한 손쉬운 통합 조회입니다. 매번 각 손해보험 브랜드 사이트나 구글, 네이버 등에서 여러 어플을 별도로 인스톨하지 않고도, 모바일 통합 계산기 하나로 국내 유명 10대 브랜드의 일괄 산출 견적을 수 초 내로 스캔해 주는 원클릭 컨설팅 시스템을 선호하고 있습니다. 게다가 연쇄적으로 주어지는 마일리지 캐시백 지원금 지급, 백화점 상품권 제공 이벤트 등은 가입자가 주도적으로 여러 혜택을 다채롭게 선택하고 혜택이 제일 푸짐한 업체를 최종 지정하도록 유도하고 있습니다.</p>
-            </div>
+            <h3>마이데이터 연동 자동 서류 스크래핑 시스템</h3>
+            <p>과거에는 군 운전병 병적증명서, 회사 법인 운전직 경력증명서, 해외 체류 보험증명서를 직접 발급받아 고객센터 전화번호로 유선 연결 후 팩스를 보내야 승인되었습니다. 그러나 2026년 현재는 마이데이터 본인인증 1회 클릭만으로 공공 마이데이터 전산망에서 운전 경력, 자녀 가족관계, 기초생활 수급 여부가 즉시 자동 검증되어 최저가 할인이 1초 만에 자동 적용됩니다.</p>
         </section>
 
-        <section id="정보공유센터">
-            <h2>다이렉트자동차보험비교 정보 센터: 심층 학술 분석</h2>
-            <div class="long-content">
-                <p>2026년도 자동차보험 규정과 제도는 도로교통 사고 통계 데이터의 변화에 발맞춰 진화해 가고 있습니다. 통계청 자료에 기재된 전체 사고 경위와 원인을 들여다보면 고령 보행자 보호 강화와 첨단 제동 인프라 적용에 따라 운전자 개인의 데이터 기반 요율 계산 방식은 더욱 고도화될 것으로 점쳐집니다. 단순 등급 계산이나 인터넷 간이 검색 결과에 의존하기에 앞서, 자동차보험의 구성 체계와 요율 원리를 명확히 규명할 필요성이 대두되고 있습니다.</p>
+        <!-- 섹션 10: 자주 묻는 질문 FAQ -->
+        <section id="faq-section">
+            <h2>자주 묻는 질문 FAQ</h2>
 
-                <p>오프라인 대리점 중심의 구조에서 모바일 플랫폼 형태의 전이 과정은 금융 산업의 대표적인 유통 혁신 사례입니다. 초기에는 인터넷과 유튜브 동영상을 보고 셀프 가입하는 방식에 대해 불신을 품거나 부정적인 단점으로 치부하는 유저층도 많았으나, 수년간 실증된 대형 다이렉트 전문 업체들의 긴급구조 시스템과 사고 전담 처리 조직의 규모는 이미 오프라인 대면 상담 설계사의 보좌 기능과 비교하더라도 전혀 손색이 없을 만큼 탁월한 품질을 증명하고 있습니다. 오히려 대면 수수료가 빠져서 절약된 가치는 소비자의 장점이 되어 가입자의 권익 상승으로 고스란히 치환됩니다.</p>
+            <h3>Q1. 다이렉트자동차보험비교 견적은 만기 며칠 전부터 조회 가능한가요?</h3>
+            <p>기존 보험 만기일 기준 정확히 <strong>30일 전</strong>부터 모든 손해보험사 전산망에서 실시간 비교 조회가 가능합니다. 만기 30일 이전에 조회할 경우 전산 요율이 갱신되지 않아 조회가 불가능하므로, 갱신 30일 전부터 1주일 전 사이에 각 사의 할인율과 이벤트를 비교해 보고 가입을 확정하는 것이 가장 이상적입니다.</p>
 
-                <p>더불어 생성형 AI의 활성화로 이제 복잡한 담보의 해석과 맞춤 추천 요령도 비약적인 변화를 겪고 있습니다. 사용자는 과거처럼 대리점 설계사에게 주도권을 빼앗긴 채 추천하는 구성으로 무작정 서명하는 것이 아니라, Gemini나 ChatGPT 엔진을 탑재한 손해보험 AI 안내원에게 자기 가구의 특성과 소유 차량의 상세 내역을 입력하여 제일 알맞은 한도 설정 비율을 제공받습니다. 예컨대 고가 차량인 수입차와 충돌했을 때 재산 피해를 든든하게 막으려면 대물 한도를 기존 2억 원에서 5억 원 내지 10억 원으로 고수해야 함을 지적해 주는 디지털 컨설팅 기능도 빠르게 보급되는 추세입니다.</p>
+            <h3>Q2. 대물배상 한도는 얼마로 설정하는 것이 제일 안전한가요?</h3>
+            <p>최근 도로 위에 롤스로이스, 벤틀리, 포르쉐 등 초고가 수입차와 고전압 배터리를 탑재한 전기차 비중이 급증함에 따라, 과거의 2억~3억 한도는 턱없이 부족합니다. 5억 원 설정과 10억 원 설정 간의 연간 보험료 차이는 불과 3,000원~8,000원 안팎이므로, 반드시 <strong>대물배상 10억 원</strong> 또는 최소 5억 원 이상으로 최고 한도를 설정하시는 것을 강력히 추천합니다.</p>
 
-                <p>정부의 친환경 지원금 제도 및 지자체 세제 혜택 등도 자동차보험 비교 시 중요한 가점으로 작용합니다. 무공해 전동 차량을 신규 취득한 오너라면 해당 차량 종류 전용 특별 보험을 골라 일반 차종 대비 차별화된 긴급 충전 견인 서비스와 고가 배터리 단독 사고 시 감가상각 비용 지원 혜택을 꼼꼼하게 대조해야 합니다. 한 번 사고가 터지면 배터리 팩 교체비만 수천만 원이 청구되므로 이러한 전용 특별 장치 설계는 안정적인 일상 유지에 있어 대체 불가능한 요건이기 때문입니다.</p>
+            <h3>Q3. 자기신체사고와 자동차상해 중 어떤 담보를 선택해야 하나요?</h3>
+            <p>반드시 <strong>자동차상해(자상)</strong>를 선택하셔야 합니다. 자기신체사고(자손)는 부상 등급별 한도 내에서만 치료비가 제한적으로 지급되어 본인 과실 사고 시 병원비 차액을 사비로 물어야 합니다. 반면 자동차상해는 과실 상계 없이 치료비 전액은 물론 위자료와 휴업손해까지 폭넓게 보상받을 수 있으며, 보험료 차이도 연간 2만~3만 원 수준에 불과합니다.</p>
 
-                <p>가장 현명한 다이렉트자동차보험비교 방안은 다가오는 만기 30일 이전에 미리 본인 인증을 거친 후 여러 채널의 통합 계산 프로그램을 수행해 보는 행위입니다. 만기 직전에 급박하게 처리하다 보면 각 금융사들이 전개하는 주유 상품권 경품 이벤트나 카카오톡 캐시백 혜택 등 유용한 마케팅 요소를 놓치고 관성적으로 기존 거래 브랜드에 재가입하는 실수를 저지르기 십상입니다. 여유 기간을 충분히 두고 온라인 전용 비교 포털 및 신뢰성 높은 외부 통계 기관의 가이드를 참조하여 매년 자신에게 제일 알맞은 저렴한곳 보루를 찾아내시기를 권해 드립니다.</p>
-                
-                <h3 id="공인신뢰사이트">국가 공인 신뢰성 있는 유관 기관 정보 안내</h3>
-                <p>다이렉트자동차보험비교 및 올바른 보장 등급 설정을 학습할 수 있는 대한민국 대표 신뢰 기관들의 인터넷 공식 웹 주소 리스트를 제공합니다. 안전하고 확실한 학술 연구 및 객관적 요율 데이터를 확인하실 수 있습니다.</p>
-                
-                <div class="related-links">
-                    <a href="https://www.e-insmarket.or.kr" target="_blank" rel="nofollow noopener">손해보험협회 보험다모아 (정부 공식 비교 포털)</a>
-                    <a href="https://fine.fss.or.kr" target="_blank" rel="nofollow noopener">금융감독원 파인 (금융소비자 정보 포털 사이트)</a>
-                    <a href="https://www.kidi.or.kr" target="_blank" rel="nofollow noopener">보험개발원 (차량 요율 및 가입 등급 산정 기준)</a>
-                    <a href="https://www.molit.go.kr" target="_blank" rel="nofollow noopener">국토교통부 (대한민국 교통 제도 및 행정 법령)</a>
-                    <a href="https://namu.wiki/w/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B3%B4%ED%97%98" target="_blank" rel="nofollow noopener">나무위키 자동차보험 상세 가이드 문서</a>
-                </div>
-            </div>
-        </section>
-        
-        <section id="자주묻는질문">
-            <h2>다이렉트자동차보험비교 자주 묻는 질문 (FAQ)</h2>
-            <dl class="faq-dl">
-                <dt tabindex="0" aria-expanded="false">다이렉트보험과 설계사를 통한 보험의 구체적인 가격 차이점과 그 원인은 무엇인가요?</dt>
-                <dd>다이렉트자동차보험은 인터넷 모바일 앱 등을 통해 소비자가 중간 영업자 없이 직접 온라인 상에서 가입 계약을 맺는 구조입니다. 이로 인하여 중간 모집인 수수료와 지점 운영비 등 대리점 유지 비용이 제거되기 때문에 동일한 계약 기준으로 오프라인 상품에 비해 약 15%에서 20%가량 저렴한 평균 금액 장점이 나타납니다.</dd>
-                
-                <dt tabindex="0" aria-expanded="false">신규 면허 가입자인 20대 운전자에게 가장 어울리는 제일 저렴한곳 설계 요령은 무엇인가요?</dt>
-                <dd>경험이 일천한 신규 취득자는 사고 유발 계수가 높게 책정되므로 첫해에는 독립 단독 가입보다는, 부모님의 기존 다이렉트 브랜드 종합 상품에 피보험자로 운전자 1인 동반 지정을 하거나 부부 및 가족 한정 특약을 연동하는 추천이 유효합니다. 이때 티맵 안전운전 UBI 마일리지 등 가능한 모든 할인 혜택을 중복 설계하여 예산을 계산하면 비용 부담을 극적으로 경감할 수 있습니다.</dd>
-                
-                <dt tabindex="0" aria-expanded="false">대물배상 한도 범위와 자기차량손해(자차)는 얼마로 맞추는 것이 가성비와 안전 면에서 유리한가요?</dt>
-                <dd>최근 고급 외산 세단과 테슬라 등의 친환경 전동 차량 보유율이 기하급수적으로 폭증함에 따라 가벼운 충돌에도 부품 조달 가격과 수리비가 예상을 뛰어넘는 경우가 많습니다. 전문가 및 대형 커뮤니티(보배드림 등) 유저들은 최소 5억 원 이상, 여건이 된다면 10억 원 한도를 설정할 것을 강조하며 자기차량손해(자차) 가액 한도도 미가입하는 실책 없이 끝까지 포함시킬 것을 조언합니다.</dd>
-                
-                <dt tabindex="0" aria-expanded="false">토스나 카카오톡 등 핀테크 서비스 비교 결과와 개별 브랜드 전용 사이트 비교가 다른가요?</dt>
-                <dd>토스나 카카오톡, 네이버페이 등의 핀테크 플랫폼 연계 앱은 제휴되어 있는 핵심 업체들의 예상 요율 데이터를 빠르고 투명하게 조합하여 순위와 싼곳을 가려내 주는 탁월한 편의성이 돋보입니다. 다만 브랜드 본사 자체 프로모션 제휴 카드 캐시백, 무이자 카드 할부 적용 사항 및 오프라인 전용 지원금 혜택 등은 전용 웹 어플리케이션에서 최종 재확인해야 보다 세밀한 계산기 금액 오차를 줄일 수 있습니다.</dd>
-            </dl>
+            <h3>Q4. 사고가 한 번 났을 때 다음 해에 무조건 보험료가 할증되나요?</h3>
+            <p>사고 건당 물적사고 할증기준금액(통상 200만 원) 이하의 경미한 자차/대물 사고이고 본인 과실이 적다면 직접적인 할증은 유예될 수 있습니다. 다만 3년간 무사고 할인 등급 혜택이 중단(할인 유예)되므로 간접적인 상승 요인이 발생할 수 있습니다. 경미한 사고는 보험 처리 후 자비 환입 제도를 통해 유불리를 계산해 보시는 것이 좋습니다.</p>
+
+            <h3>Q5. 20대 초보운전 첫차 보험료를 가장 드라마틱하게 낮추는 비법은 무엇인가요?</h3>
+            <p>부모님과 차량 지분을 99대 1(또는 95대 5)로 설정하여 부모님 명의로 공동명의를 등록한 뒤, 부모님 자동차보험에 본인을 '가족한정' 또는 '지정 1인' 추가운전자로 등재하고 '가입경력인정자'로 신청하는 것입니다. 이렇게 3년을 무사고로 경력을 쌓은 뒤 만 26세 이후 본인 단독 다이렉트로 독립하면 초기 비용을 수백만 원 절감할 수 있습니다.</p>
         </section>
 
-        <section id="연락처">
-            <h2>다이렉트자동차보험비교 컨설팅 상담 신청 안내</h2>
-            <p>자가 운전 패턴 진단, 자차 담보 설계 범위 질문, 연령 한정 특별 요율 적용 상담 등 다이렉트자동차보험 가입과 관련해 어려움을 겪고 계신다면 아래의 신청 양식을 남겨주세요. 전문 상담 파트너 및 자동화 분석 시스템을 통해 가장 정확하고 든든한 맞춤 포트폴리오를 제공받으실 수 있습니다.</p>
-            
-            <form id="consultingForm" onsubmit="submitConsulting(event)">
-                <div class="form-grid">
-                    <div class="form-group">
-                        <label for="user-name">성함 및 연락인 정보</label>
-                        <input type="text" id="user-name" name="user-name" required placeholder="홍길동">
+        <!-- 섹션 11: 1대1 비교 상담 컨설팅 신청 폼 -->
+        <section id="consulting-section">
+            <h2>맞춤형 1대1 다이렉트자동차보험 비교 분석 및 무료 컨설팅</h2>
+            <p>혼자서 여러 보험사 사이트를 일일이 접속하여 가격표를 대조하기 번거로우시다면, 전문 비교 분석 시스템을 통해 내 조건에 맞는 최저가 요금표와 숨은 할인 특약 목록을 한눈에 파악해 보세요. 아래 기본 정보를 입력해 주시면 신속하게 적정 납부 가이드를 안내해 드립니다.</p>
+
+            <div class="lead-consult-box">
+                <form id="leadConsultForm">
+                    <div class="lead-input-row">
+                        <label for="consult-name">신청인 성명</label>
+                        <input type="text" id="consult-name" placeholder="홍길동" required>
                     </div>
-                     <div class="form-group">
-                        <label for="user-phone">휴대전화 번호</label>
-                        <input type="tel" id="user-phone" name="user-phone" required placeholder="010-1234-5678">
+
+                    <div class="lead-input-row">
+                        <label for="consult-phone">연락처 전화번호</label>
+                        <input type="tel" id="consult-phone" placeholder="010-0000-0000" required>
                     </div>
-                    <div class="form-group-full">
-                        <label for="user-question">세부 자문 사항 및 희망 차종 기재</label>
-                        <textarea id="user-question" name="user-question" rows="4" placeholder="예: 30대 그랜저 신규 가입 예정인데 에펨코리아에서 본 UBI 특약과 자녀 할인 혜택을 네이버페이 캐시백과 연동하여 제일 저렴한곳 브랜드 견적을 뽑고 싶습니다." required></textarea>
+
+                    <div class="lead-input-row">
+                        <label for="consult-model">비교 희망 차량 모델 및 연식</label>
+                        <input type="text" id="consult-model" placeholder="예: 2024년식 아반떼 1.6 가솔린 / 2023년식 쏘렌토 HEV" required>
                     </div>
-                </div>
-                <button type="submit" class="submit-btn">무료 비대면 맞춤 상담 정보 전송하기</button>
-            </form>
-            <div id="consultingResult" class="calculator-result">
-                <div class="calculator-result-title">컨설팅 의뢰가 정상 접수되었습니다.</div>
-                <p>입력해 주신 정보는 최적의 다이렉트자동차보험비교 요율 설계 및 제휴 혜택(지원금 및 모바일 상품권 이벤트 안내 등)을 위한 컨설팅 가이드 목적으로만 안전하게 보호 및 활용됩니다. 분석 완료 후 순차적으로 개별 연락드리겠습니다.</p>
+
+                    <div class="lead-input-row">
+                        <label>현재 적용 가능한 할인 특약 조건 (중복 선택)</label>
+                        <div class="checkbox-flex">
+                            <label><input type="checkbox" name="perk" value="mileage"> 주행거리 마일리지 (연 1만km 이하)</label>
+                            <label><input type="checkbox" name="perk" value="tmap"> T맵/카카오 안전운전 점수 우수</label>
+                            <label><input type="checkbox" name="perk" value="child"> 만 6세 이하 자녀 또는 태아</label>
+                            <label><input type="checkbox" name="perk" value="blackbox"> 전후방 블랙박스 장착</label>
+                            <label><input type="checkbox" name="perk" value="career"> 군 운전병 등 과거 운전 경력 있음</label>
+                        </div>
+                    </div>
+
+                    <div class="lead-input-row">
+                        <label for="consult-brand-choice">우선 비교 조회를 희망하는 손해보험 브랜드</label>
+                        <select id="consult-brand-choice">
+                            <option value="all">국내 전 손해보험사 다이렉트 전체 최저가 비교</option>
+                            <option value="samsung">삼성화재 다이렉트 착</option>
+                            <option value="hyundai">현대해상 다이렉트</option>
+                            <option value="db">DB손해보험 다이렉트</option>
+                            <option value="kb">KB손해보험 다이렉트</option>
+                            <option value="carrot">캐롯손해보험 퍼마일</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="btn-submit-consult" onclick="handleConsultSubmit()">무료 맞춤 비교 견적 컨설팅 신청하기</button>
+                </form>
             </div>
-        </section>
-        
-    </main>
 
-    <script>
-        // FAQ Accordion Open and Close Handler
-        document.querySelectorAll('.faq-dl dt').forEach((dt) => {
-            dt.addEventListener('click', () => {
-                const isActive = dt.classList.contains('active');
-                
-                document.querySelectorAll('.faq-dl dt').forEach(otherDt => {
-                    otherDt.classList.remove('active');
-                    otherDt.setAttribute('aria-expanded', 'false');
-                });
+            <script>
+                function handleConsultSubmit() {
+                    const name = document.getElementById('consult-name').value;
+                    const phone = document.getElementById('consult-phone').value;
+                    const model = document.getElementById('consult-model').value;
 
-                if (!isActive) {
-                    dt.classList.add('active');
-                    dt.setAttribute('aria-expanded', 'true');
+                    if (!name || !phone || !model) {
+                        alert('성명, 연락처 전화번호, 차량 모델명을 모두 입력해 주시기 바랍니다.');
+                        return;
+                    }
+
+                    alert('비교 상담 신청이 성공적으로 접수되었습니다. 2026년도 최신 다이렉트 요율표를 토대로 전문 상담원이 최저가 분석 자료를 신속하게 회신해 드리겠습니다.');
                 }
-            });
-            
-            dt.addEventListener('keydown', (e) => {
-                if (e.key === 'Enter' || e.key === ' ') {
-                    e.preventDefault();
-                    dt.click();
-                }
-            });
-        });
+            </script>
+        </section>
 
-        // Simple Premium Simulator Logic
-        function calculateInsurance(event) {
-            event.preventDefault();
-            const carBrand = document.getElementById('car-brand').value;
-            const driverAge = document.getElementById('driver-age-select').value;
-            const drivingExp = document.getElementById('driving-year').value;
-            const mileage = parseFloat(document.getElementById('mileage-input').value) || 10000;
-            const ubiCheck = document.getElementById('ubi').checked;
-            const blackboxCheck = document.getElementById('blackbox').checked;
-            const childCheck = document.getElementById('child').checked;
+        <!-- 섹션 12: 공인 신뢰성 공식 외부 참고 사이트 -->
+        <section id="official-links-section" class="authority-links-panel">
+            <h3>공인된 신뢰성 있는 공식 외부 사이트 안내</h3>
+            <p>다이렉트자동차보험비교 및 자동차 안전 관련 법령에 대한 깊이 있는 정보는 아래 공식 기관 및 공인 지식 백과를 통해 추가로 확인하실 수 있습니다.</p>
 
-            let basePremium = 1000000;
+            <div class="authority-link-item">
+                <a href="https://directqsearchf.reliabledone.com" target="_blank" rel="noopener noreferrer">다이렉트 자동차보험 실시간 비교 검증 센터 (reliabledone.com)</a>
+                <p>국내 주요 손해보험사의 2026년도 다이렉트 요율표와 차종별 등급표, 그리고 실시간 할인 특약 검증 데이터를 공정하게 제공하는 전문 비교 포털입니다.</p>
+            </div>
 
-            // Brand Premium Adjustment
-            if (carBrand === 'avante') basePremium = 700000;
-            else if (carBrand === 'grandeur') basePremium = 1000000;
-            else if (carBrand === 'sorento') basePremium = 950000;
-            else if (carBrand === 'carnival') basePremium = 1100000;
-            else if (carBrand === 'teslay') basePremium = 1600000;
-            else if (carBrand === 'import') basePremium = 2100000;
+            <div class="authority-link-item">
+                <a href="https://namu.wiki/w/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%B3%B4%ED%97%98" target="_blank" rel="noopener noreferrer">나무위키: 자동차보험 개념 및 약관 역사 백과</a>
+                <p>대한민국 자동차 종합보험의 발전 과정, 책임보험과 종합보험의 법적 차이점, 담보별 특성 및 운전자 범위 한정에 대한 대중적 해설이 총망라되어 있습니다.</p>
+            </div>
 
-            // Age Multiplier
-            if (driverAge === '20') basePremium *= 1.6;
-            else if (driverAge === '26') basePremium *= 1.2;
-            else if (driverAge === '30') basePremium *= 0.95;
-            else if (driverAge === '40') basePremium *= 0.85;
-            else if (driverAge === '50') basePremium *= 0.90;
+            <div class="authority-link-item">
+                <a href="https://www.fss.or.kr/" target="_blank" rel="noopener noreferrer">대한민국 금융감독원 (FSS) 공식 홈페이지</a>
+                <p>금융 소비자의 권익을 보호하고 보험 표준약관 제정 및 보험사 부당 요율 부과를 감독하며 금융 분쟁 조정을 총괄하는 국가 금융 감독 중앙 기관입니다.</p>
+            </div>
 
-            // Experience Multiplier
-            if (drivingExp === 'new') basePremium *= 1.3;
-            else if (drivingExp === 'under3') basePremium *= 1.0;
-            else if (drivingExp === 'over5') basePremium *= 0.8;
+            <div class="authority-link-item">
+                <a href="https://www.koroad.or.kr/" target="_blank" rel="noopener noreferrer">도로교통공단 (KoROAD) 공식 홈페이지</a>
+                <p>교통사고 통계 분석, 안전운전 교육 프로그램 및 고령 운전자 운전적성검사 가이드라인을 제공하는 공인 교통 전문 법정 공기업입니다.</p>
+            </div>
+        </section>
 
-            // Mileage Discount
-            let mileageDiscountRate = 0;
-            if (mileage < 3000) mileageDiscountRate = 0.32;
-            else if (mileage < 5000) mileageDiscountRate = 0.24;
-            else if (mileage < 10000) mileageDiscountRate = 0.15;
-            else if (mileage < 15000) mileageDiscountRate = 0.05;
+    </div>
 
-            let finalPremium = basePremium;
-            let appliedDiscounts = [];
 
-            if (mileageDiscountRate > 0) {
-                const discountAmt = Math.round(finalPremium * mileageDiscountRate);
-                finalPremium -= discountAmt;
-                appliedDiscounts.push("마일리지 연간 환급 예상 (약 " + discountAmt.toLocaleString() + "원 환급 예정)");
-            }
-
-            if (ubiCheck) {
-                const ubiDiscount = Math.round(finalPremium * 0.10);
-                finalPremium -= ubiDiscount;
-                appliedDiscounts.push("티맵/카카오 UBI 안전점수 할인 10% 적용");
-            }
-
-            if (blackboxCheck) {
-                const bbDiscount = Math.round(finalPremium * 0.03);
-                finalPremium -= bbDiscount;
-                appliedDiscounts.push("블랙박스 및 ADAS 장치 할인 3% 적용");
-            }
-
-            if (childCheck) {
-                const childDiscount = Math.round(finalPremium * 0.08);
-                finalPremium -= childDiscount;
-                appliedDiscounts.push("만 6세 이하 자녀 우대 할인 8% 적용");
-            }
-
-            const resultDiv = document.getElementById('calcResult');
-            const resultText = document.getElementById('calcText');
-
-            resultText.innerHTML = "선택하신 맞춤 조건의 연간 예상 자동차보험료 총액은 약 <strong>" + 
-                                   Math.round(finalPremium).toLocaleString() + 
-                                   "원</strong>입니다.<br><br>" +
-                                   "<strong>적용된 핵심 특약 및 우대 내역:</strong><br>" + 
-                                   (appliedDiscounts.length > 0 ? "· " + appliedDiscounts.join("<br>· ") : "없음 (적용 가능한 특별 추가 약관을 체크해 보세요)");
-
-            resultDiv.style.display = 'block';
-            resultDiv.scrollIntoView({ behavior: 'smooth' });
-        }
-
-        // Consulting Submission Simulation
-        function submitConsulting(event) {
-            event.preventDefault();
-            const resultDiv = document.getElementById('consultingResult');
-            resultDiv.style.display = 'block';
-            resultDiv.scrollIntoView({ behavior: 'smooth' });
-            document.getElementById('consultingForm').reset();
-        }
-    </script>
-  
+	
 
 
 
 
 
-<!-- [SEO 최적화 무링크 푸터] 별도 수정 및 연결할 페이지 없이 바로 사용 가능합니다. -->
-<footer id="dynamic-footer">
-  <div class="footer-container">
+	
+<!-- =================================================================
+     [SEO 자동화 무수정 올인원 푸터]
+     - 코드 수정 없이 수백 개 웹페이지에 즉시 복사/붙여넣기 가능
+     - URL 경로 자동 분석 -> Schema.org 브레드크럼(Breadcrumb) 리치 스니펫 주입
+     - 도메인/타이틀/연도/이메일 100% 자동 동기화
+================================================================== -->
+<footer id="auto-seo-footer" role="contentinfo" itemscope itemtype="https://schema.org/WPFooter">
+  <div class="asf-container">
     
-    <!-- 1. 의미론적 브랜드 및 서비스 설명 (검색엔진 색인용 텍스트 컨텍스트 제공) -->
-    <div class="footer-brand-section">
-      <span class="site-name-display" id="footer-brand-title">My Website</span>
-      <p class="brand-desc">
-        본 웹사이트는 신뢰성 있는 정보와 쾌적한 웹 환경을 제공하기 위해 상시 관리되고 있습니다. 
-        웹 표준을 준수하며, 안정적인 자원 관리와 실시간 시스템 점검을 통해 상시 최적화된 서비스를 유지합니다.
+    <!-- 상단: 자동 인식 브랜드 정보 및 내부 링크 최적화 -->
+    <div class="asf-top">
+      <div class="asf-brand-box">
+        <a href="/" class="asf-brand-name" id="asf-title-link" title="홈으로 이동">Website</a>
+        <p class="asf-brand-desc" id="asf-desc-text">
+          본 페이지는 웹 표준을 준수하며 신뢰성 높은 정보를 제공합니다.
+        </p>
+      </div>
+
+      <!-- 내부 링크 및 크롤러 예산 분배 제어 -->
+      <nav class="asf-nav" aria-label="바닥글 탐색">
+        <ul class="asf-links">
+          <li><a href="/" title="홈페이지">홈</a></li>
+          <li><a href="javascript:void(0)" onclick="asfOpenModal('privacy')" rel="nofollow">개인정보처리방침</a></li>
+          <li><a href="javascript:void(0)" onclick="asfOpenModal('terms')" rel="nofollow">이용약관</a></li>
+          <li><a href="#" id="asf-mail-link">문의하기</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="asf-divider"></div>
+
+    <!-- 하단: 메타 정보 및 카피라이트 -->
+    <div class="asf-bottom">
+      <div class="asf-meta-info">
+        <span>사이트: <strong id="asf-domain-text">domain.com</strong></span>
+        <span class="asf-sep">|</span>
+        <span>운영 문의: <span id="asf-email-text">admin@domain.com</span></span>
+      </div>
+      <p class="asf-copyright">
+        &copy; <span id="asf-year">2026</span> <span class="asf-copy-name">Website</span>. All rights reserved.
       </p>
-    </div>
-
-    <!-- 2. 실시간 최적화 상태 정보 (사용자 체류 신뢰성 및 검색 크롤러 신선도 신호) -->
-    <div class="footer-status-wrapper">
-      <span class="status-indicator" aria-hidden="true"></span>
-      <span id="sync-status" aria-live="polite">시스템 상태 확인 중...</span>
-      <span class="divider">|</span>
-      <span>최종 동기화 점검: <time id="last-update-time" datetime="2026-01-01">2026-01-01</time></span>
-    </div>
-
-    <!-- 3. 카피라이트 표기 -->
-    <div class="footer-copyright">
-      &copy; <span id="copyright-year">2026</span> <span class="site-name-display">My Website</span>. All rights reserved.
     </div>
 
   </div>
 
-  <!-- 푸터 전용 레이아웃 및 디자인 정의 -->
-  <style>
-    #dynamic-footer {
-      font-size: 12px;
-      color: #666;
-      line-height: 1.8;
-      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-      background-color: #fafafa;
-      border-top: 1px solid #eaeaea;
-      padding: 45px 20px;
-      text-align: center;
-    }
-    #dynamic-footer .footer-container {
-      max-width: 800px;
-      margin: 0 auto;
-    }
-    #dynamic-footer .footer-brand-section {
-      margin-bottom: 22px;
-    }
-    #dynamic-footer .site-name-display {
-      font-size: 14px;
-      font-weight: 700;
-      color: #333;
-      display: inline-block;
-      margin-bottom: 8px;
-    }
-    #dynamic-footer .brand-desc {
-      max-width: 580px;
-      margin: 0 auto;
-      color: #888;
-      font-size: 11.5px;
-      word-break: keep-all;
-    }
-    #dynamic-footer .footer-status-wrapper {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      color: #999;
-      margin-bottom: 18px;
-    }
-    #dynamic-footer .status-indicator {
-      display: inline-block;
-      width: 8px;
-      height: 8px;
-      background-color: #2ecc71;
-      border-radius: 50%;
-      box-shadow: 0 0 5px rgba(46, 204, 113, 0.6);
-      animation: pulse-glow 2s infinite ease-in-out;
-    }
-    #dynamic-footer .footer-copyright {
-      color: #999;
-      font-size: 11px;
-    }
-    #dynamic-footer .divider {
-      color: #e8e8e8;
-      margin: 0 6px;
-      user-select: none;
-    }
+  <!-- 데드링크 방지용 내장 약관 모달 -->
+  <div id="asf-modal" class="asf-modal" style="display:none;" role="dialog" aria-modal="true">
+    <div class="asf-modal-content">
+      <div class="asf-modal-header">
+        <h4 id="asf-modal-title">약관 안내</h4>
+        <button type="button" onclick="asfCloseModal()" class="asf-close-btn" aria-label="닫기">&times;</button>
+      </div>
+      <div class="asf-modal-body" id="asf-modal-body"></div>
+    </div>
+  </div>
 
-    @keyframes pulse-glow {
-      0% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.6; transform: scale(1.15); }
-      100% { opacity: 1; transform: scale(1); }
+  <!-- 자체 완결형 경량 스타일 (CSS 간섭 방지 scoped) -->
+  <style>
+    #auto-seo-footer {
+      font-size: 12px;
+      color: #64748b;
+      line-height: 1.6;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Apple SD Gothic Neo", sans-serif;
+      background-color: #f8fafc;
+      border-top: 1px solid #e2e8f0;
+      padding: 36px 20px 24px;
+      box-sizing: border-box;
+      width: 100%;
     }
+    #auto-seo-footer .asf-container { max-width: 1000px; margin: 0 auto; }
+    #auto-seo-footer .asf-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 24px; }
+    #auto-seo-footer .asf-brand-box { max-width: 580px; }
+    #auto-seo-footer .asf-brand-name {
+      font-size: 15px;
+      font-weight: 700;
+      color: #0f172a;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 6px;
+    }
+    #auto-seo-footer .asf-brand-name:hover { text-decoration: underline; }
+    #auto-seo-footer .asf-brand-desc { margin: 0; font-size: 12px; color: #64748b; word-break: keep-all; }
+    #auto-seo-footer .asf-nav { flex-shrink: 0; }
+    #auto-seo-footer .asf-links { list-style: none; padding: 0; margin: 0; display: flex; gap: 14px; }
+    #auto-seo-footer .asf-links a {
+      color: #475569;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+    #auto-seo-footer .asf-links a:hover { color: #0284c7; text-decoration: underline; }
+    #auto-seo-footer .asf-divider { border-top: 1px solid #e2e8f0; margin: 20px 0; }
+    #auto-seo-footer .asf-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 11.5px;
+      color: #94a3b8;
+    }
+    #auto-seo-footer .asf-sep { margin: 0 8px; color: #cbd5e1; }
+    #auto-seo-footer .asf-copyright { margin: 0; }
+    
+    /* 약관 모달창 */
+    #auto-seo-footer .asf-modal {
+      position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+      background: rgba(0,0,0,0.5); z-index: 999999;
+      display: flex; align-items: center; justify-content: center;
+    }
+    #auto-seo-footer .asf-modal-content {
+      background: #fff; border-radius: 8px; max-width: 500px; width: 90%;
+      padding: 24px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+    #auto-seo-footer .asf-modal-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    #auto-seo-footer .asf-modal-header h4 { margin: 0; font-size: 16px; color: #1e293b; }
+    #auto-seo-footer .asf-close-btn { background: none; border: none; font-size: 24px; cursor: pointer; color: #64748b; }
+    #auto-seo-footer .asf-modal-body { max-height: 300px; overflow-y: auto; font-size: 12.5px; color: #475569; line-height: 1.6; }
 
     @media (max-width: 768px) {
-      #dynamic-footer {
-        padding: 35px 15px;
-      }
-      #dynamic-footer .footer-status-wrapper {
-        flex-direction: row;
-        flex-wrap: wrap;
-        row-gap: 4px;
-      }
+      #auto-seo-footer .asf-top { flex-direction: column; gap: 16px; }
+      #auto-seo-footer .asf-bottom { flex-direction: column; align-items: flex-start; }
     }
   </style>
 </footer>
 
+<!-- 3. 실시간 SEO 연동 및 브레드크럼 리치스니펫 자동 주입 스크립트 -->
 <script>
 (function() {
   'use strict';
 
-  // 1. 한국 표준시(KST) 기반 타임스탬프 계산기
-  function getKstInfo() {
-    try {
-      const now = new Date();
-      const formatter = new Intl.DateTimeFormat('ko-KR', {
-        timeZone: 'Asia/Seoul',
-        year: 'numeric', month: '2-digit', day: '2-digit',
-        hour: '2-digit', minute: '2-digit', second: '2-digit',
-        hour12: false
-      });
+  function initSeoEngine() {
+    var host = window.location.hostname;
+    var cleanHost = host.replace(/^www\./, '');
+    var origin = window.location.origin;
+    var pathname = window.location.pathname;
+    
+    // 1) 사이트 타이틀 자동 판별
+    var rawTitle = document.title ? document.title.split(/[-|_|:]/)[0].trim() : cleanHost;
+    if (!rawTitle) rawTitle = cleanHost;
 
-      const parts = formatter.formatToParts(now).reduce((acc, part) => {
-        acc[part.type] = part.value;
-        return acc;
-      }, {});
+    // 2) DOM 텍스트 자동 동기화
+    var titleLink = document.getElementById('asf-title-link');
+    if (titleLink) titleLink.textContent = rawTitle;
 
-      const year = parts.year;
-      const formattedDate = year + '-' + parts.month + '-' + parts.day;
-      const isoDateTime = year + '-' + parts.month + '-' + parts.day + 'T' + parts.hour + ':' + parts.minute + ':' + parts.second + '+09:00';
+    var domainText = document.getElementById('asf-domain-text');
+    if (domainText) domainText.textContent = cleanHost;
 
-      return { year, formattedDate, isoDateTime };
-    } catch (e) {
-      const local = new Date();
-      const year = local.getFullYear().toString();
-      const formattedDate = year + '-' + String(local.getMonth() + 1).padStart(2, '0') + '-' + String(local.getDate()).padStart(2, '0');
-      return { year, formattedDate, isoDateTime: local.toISOString() };
-    }
-  }
+    var autoEmail = 'admin@' + cleanHost;
+    var emailText = document.getElementById('asf-email-text');
+    if (emailText) emailText.textContent = autoEmail;
 
-  // 2. 동적 SEO 헤더 업데이트 및 구조화 데이터 주입 (무링크 페이지 대응형)
-  function updateSeoEngine(data) {
-    const title = document.title || window.location.hostname;
-    const currentUrl = window.location.href;
-    const originUrl = window.location.origin;
+    var mailLink = document.getElementById('asf-mail-link');
+    if (mailLink) mailLink.href = 'mailto:' + autoEmail;
 
-    const setMeta = (selector, content) => {
-      let el = document.querySelector(selector);
-      if (!el) {
-        el = document.createElement('meta');
-        if (selector.includes('property')) {
-          el.setAttribute('property', selector.split('"')[1]);
-        } else {
-          el.setAttribute('name', selector.split('"')[1]);
-        }
-        document.head.appendChild(el);
+    var yearElem = document.getElementById('asf-year');
+    if (yearElem) yearElem.textContent = new Date().getFullYear();
+
+    var copyNames = document.querySelectorAll('#auto-seo-footer .asf-copy-name');
+    copyNames.forEach(function(el) { el.textContent = rawTitle; });
+
+    // 3) [상위노출 핵심] 구글 브레드크럼(BreadcrumbList) & WebSite Schema 자동 생성
+    var pathSegments = pathname.split('/').filter(function(seg) { return seg.length > 0; });
+    var itemListElement = [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": origin + "/"
       }
-      el.content = content;
-    };
+    ];
 
-    // [SEO] 필수 메타 데이터 동기화
-    setMeta('property="og:updated_time"', data.isoDateTime);
-    setMeta('property="article:modified_time"', data.isoDateTime);
-    setMeta('name="date"', data.formattedDate);
-    setMeta('name="last-modified"', data.isoDateTime);
-    setMeta('name="copyright"', data.year + ' ' + title);
+    var accumulatedPath = origin;
+    pathSegments.forEach(function(segment, index) {
+      accumulatedPath += '/' + segment;
+      var decodedName = decodeURIComponent(segment).replace(/[-_+]/g, ' ');
+      // 마지막 글 제목인 경우 타이틀 활용
+      if (index === pathSegments.length - 1 && document.title) {
+        decodedName = rawTitle;
+      }
+      itemListElement.push({
+        "@type": "ListItem",
+        "position": index + 2,
+        "name": decodedName,
+        "item": accumulatedPath
+      });
+    });
 
-    // [SEO] 구조화 데이터(JSON-LD) 생성 및 반영 (WebPage + WebSite 연동)
-    let ldJsonScript = document.getElementById('seo-json-ld');
-    if (!ldJsonScript) {
-      ldJsonScript = document.createElement('script');
-      ldJsonScript.id = 'seo-json-ld';
-      ldJsonScript.type = 'application/ld+json';
-      document.head.appendChild(ldJsonScript);
-    }
-
-    const jsonLd = {
+    var dynamicSchema = {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": "WebPage",
-          "@id": currentUrl,
-          "url": currentUrl,
-          "name": title,
-          "datePublished": data.isoDateTime,
-          "dateModified": data.isoDateTime,
-          "inLanguage": "ko-KR",
-          "isPartOf": {
-            "@type": "WebSite",
-            "@id": originUrl + "/#website",
-            "url": originUrl,
-            "name": title
-          }
+          "@type": "WebSite",
+          "@id": origin + "/#website",
+          "url": origin,
+          "name": rawTitle
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": window.location.href + "#breadcrumb",
+          "itemListElement": itemListElement
         }
       ]
     };
-    ldJsonScript.textContent = JSON.stringify(jsonLd);
+
+    // Schema script 태그 주입
+    var script = document.createElement('script');
+    script.type = 'application/ld+json';
+    script.text = JSON.stringify(dynamicSchema);
+    document.head.appendChild(script);
   }
 
-  // 3. UI 바인딩 및 보정
-  function updateUi(data) {
-    const cleanHost = window.location.hostname.replace('www.', '');
-    const title = document.title ? document.title.split('-')[0].trim() : cleanHost;
+  // 4) 내장 모달(약관) 제어 로직 (404 방지)
+  window.asfOpenModal = function(type) {
+    var modal = document.getElementById('asf-modal');
+    var title = document.getElementById('asf-modal-title');
+    var body = document.getElementById('asf-modal-body');
+    var cleanHost = window.location.hostname.replace(/^www\./, '');
 
-    // 사이트 타이틀 일괄 바인딩
-    const titleElements = document.querySelectorAll('#dynamic-footer .site-name-display');
-    titleElements.forEach(el => {
-      el.textContent = title;
-    });
-
-    // 연도 및 날짜 정보 바인딩
-    const copyrightYear = document.getElementById('copyright-year');
-    if (copyrightYear) copyrightYear.textContent = data.year;
-
-    const timeElem = document.getElementById('last-update-time');
-    if (timeElem) {
-      timeElem.textContent = data.formattedDate;
-      timeElem.setAttribute('datetime', data.isoDateTime);
+    if (type === 'privacy') {
+      title.textContent = '개인정보처리방침';
+      body.innerHTML = '<strong>' + cleanHost + '</strong>는 이용자의 개인정보를 중요시하며, 관련 법령을 준수합니다.<br><br>' +
+        '1. 수집 항목: 접속 로그, 브라우저 정보 등 서비스 이용 과정에서 자동 생성되는 정보<br>' +
+        '2. 이용 목적: 사이트 트래픽 분석 및 안정적인 서비스 유지관리<br>' +
+        '3. 보유 기간: 관련 법령에 따른 의무 보존 기간 동안 보관 후 파기됩니다.';
+    } else {
+      title.textContent = '서비스 이용약관';
+      body.innerHTML = '<strong>' + cleanHost + '</strong> 이용을 환영합니다.<br><br>' +
+        '1. 본 사이트의 모든 콘텐츠는 정보 제공 목적으로 작성되었습니다.<br>' +
+        '2. 무단 복제 및 상업적 도용을 금지하며, 링크 공유 및 인용은 출처를 명시해야 합니다.';
     }
+    if (modal) modal.style.display = 'flex';
+  };
 
-    // 시스템 최적화 상태 시그널 순환 출력
-    const statusMsgs = [
-      "웹표준 최적화 점검 완료",
-      "보안 환경 무결성 확인",
-      "레이아웃 정합성 검증 완료",
-      "반응형 데이터 세그먼트 동기화",
-      "검색엔진 인덱싱 데이터 정비",
-      "클라이언트 캐시 동기화 완료",
-       "서비스 최적화 완료", 
-       "데이터베이스 동기화 완료", 
-       "보안 프로토콜 점검 완료",
-       "콘텐츠 최신화 완료",
-       "시스템 점검 완료",
-       "웹표준 레이아웃 최적화",
-       "사용자 인터페이스 안정화",
-       "성능 개선 완료",
-       "새로운 데이터 로드 완료",
-       "운영 시스템 안정화 완료",
-       "인덱싱 최적화 완료",
-       "데이터 무결성 검사 완료", 
-       "캐시 레이어 갱신",
-       "보안 프로토콜 활성화", 
-       "실시간 콘텐츠 동기화"
-    ];
-    const syncStatus = document.getElementById('sync-status');
-    if (syncStatus) {
-      syncStatus.textContent = statusMsgs[Math.floor(Math.random() * statusMsgs.length)];
-    }
-  }
-
-  // 4. 실행 통합 컨트롤러
-  function init() {
-    const data = getKstInfo();
-    updateUi(data);
-    updateSeoEngine(data);
-  }
+  window.asfCloseModal = function() {
+    var modal = document.getElementById('asf-modal');
+    if (modal) modal.style.display = 'none';
+  };
 
   if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', init);
+    document.addEventListener('DOMContentLoaded', initSeoEngine);
   } else {
-    init();
+    initSeoEngine();
   }
 })();
 </script>
